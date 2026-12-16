@@ -38,6 +38,13 @@ jobs:
           grep -rl 'org\.opengrind\.app' src/src-tauri/tauri.ios.conf.json src/src-tauri/gen/apple | \
             xargs sed -i '' 's/org\.opengrind\.app/org.opengrind.app.sideload/g'
           grep -rn 'org.opengrind.app' src/src-tauri/tauri.ios.conf.json
+      - name: Commit local changes
+        working-directory: src
+        run: |
+          git config user.email "build@localhost"
+          git config user.name "build"
+          git add -A
+          git commit -m "zh-Hans translation and sideload bundle id"
       - name: Build sideload IPA
         working-directory: src
         run: bun run package:ios 2>&1 | tee ../build.log; test ${PIPESTATUS[0]} -eq 0
