@@ -2,7 +2,7 @@ name: Build Open Grind iOS IPA
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/open-grind-ios.yml', 'zh-Hans/**']
+    paths: ['.github/workflows/open-grind-ios.yml', 'zh-Hans/**', 'patches/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -28,6 +28,9 @@ jobs:
         uses: oven-sh/setup-bun@v2
       - name: Clone Open Grind source
         run: git clone --branch main --depth 1 --recurse-submodules https://git.opengrind.org/open-grind/open-grind src
+      - name: Fix release catalog literal matching
+        working-directory: src
+        run: git apply ../patches/check-release-catalog-literals.patch
       - name: Apply zh-Hans translation and sideload bundle id
         run: |
           cp zh-Hans/*.json src/src/lib/i18n/locales/zh-Hans/

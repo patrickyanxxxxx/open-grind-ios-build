@@ -1,0 +1,36 @@
+diff --git a/scripts/check-release-bundle.ts b/scripts/check-release-bundle.ts
+index d41c2f6..96b111a 100644
+--- a/scripts/check-release-bundle.ts
++++ b/scripts/check-release-bundle.ts
+@@ -171,16 +171,28 @@ if (files.length === 0) {
+ 
+ const catalogs = await unshippedCatalogTexts();
+ 
+-function leaksOf(texts: Fixture[]): string[] {
++// Catalog strings in generated JavaScript must match a whole literal. A raw
++// substring scan mistakes English "Open Relationship" for French "En relation".
++const jsLiterals = new Map(
++	files.filter(({ path }) => /\.[cm]?js$/.test(path)).map(({ path, text }) => [
++		path,
++		new Set(literalTexts(ts.createSourceFile(path, text, ts.ScriptTarget.Latest))),
++	] as const),
++);
++
++function leaksOf(texts: Fixture[], catalog = false): string[] {
+ 	return texts.flatMap(({ text, source }) =>
+ 		files
+-			.filter((file) => shipsIn(file, text))
++			.filter((file) => {
++				const literals = catalog ? jsLiterals.get(file.path) : undefined;
++				return literals ? literals.has(text) : shipsIn(file, text);
++			})
+ 			.map((file) => `build/${file.path}: "${text}" from ${source}`),
+ 	);
+ }
+ 
+ const fixtureLeaks = leaksOf(fixtures);
+-const catalogLeaks = leaksOf(catalogs);
++const catalogLeaks = leaksOf(catalogs, true);
+ if (fixtureLeaks.length > 0) {
+ 	console.error("error: demo fixture text ships in the release build");
+ 	for (const leak of fixtureLeaks) console.error(`  ${leak}`);
