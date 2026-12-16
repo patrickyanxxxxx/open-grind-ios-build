@@ -2,7 +2,7 @@ name: Build Open Grind iOS IPA
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/open-grind-ios.yml']
+    paths: ['.github/workflows/open-grind-ios.yml', 'zh-Hans/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,6 +11,8 @@ jobs:
     runs-on: xcode-27
     timeout-minutes: 180
     steps:
+      - name: Checkout build repo
+        uses: actions/checkout@v4
       - name: Select Xcode 27.0
         run: |
           ls /Applications | grep -i xcode
@@ -26,6 +28,16 @@ jobs:
         uses: oven-sh/setup-bun@v2
       - name: Clone Open Grind source
         run: git clone --branch v0.1.0-rc.2 --depth 1 --recurse-submodules https://git.opengrind.org/open-grind/open-grind src
+      - name: Apply zh-Hans translation and sideload bundle id
+        run: |
+          cp zh-Hans/*.json src/src/lib/i18n/locales/zh-Hans/
+          printf '["fr", "ru", "zh-Hans"]\n' > src/src/lib/i18n/shipped.json
+          # Bundle id must differ from official org.opengrind.app, otherwise the app
+          # thinks it is the project-signed build and tries direct APNs push
+          # (no entitlement when sideloaded) instead of pairing with OG Notify.
+          grep -rl 'org\.opengrind\.app' src/src-tauri/tauri.ios.conf.json src/src-tauri/gen/apple | \
+            xargs sed -i '' 's/org\.opengrind\.app/org.opengrind.app.sideload/g'
+          grep -rn 'org.opengrind.app' src/src-tauri/tauri.ios.conf.json
       - name: Build sideload IPA
         working-directory: src
         run: bun run package:ios 2>&1 | tee ../build.log; test ${PIPESTATUS[0]} -eq 0
@@ -50,4 +62,4 @@ jobs:
           gh release create "og-ipa-${{ github.run_number }}" "$IPA" \
             --repo "${{ github.repository }}" \
             --title "Open Grind iOS IPA build ${{ github.run_number }}" \
-            --notes "Built from https://git.opengrind.org/open-grind/open-grind with Xcode 27.0 on GitHub Actions. Ad-hoc signed sideload IPA, re-sign before install."
+            --notes "Built from https://git.opengrind.org/open-grind/open-grind v0.1.0-rc.2 with zh-Hans translation, bundle id org.opengrind.app.sideload (OG Notify pairing). Ad-hoc signed, re-sign before install."
