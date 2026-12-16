@@ -1,0 +1,47 @@
+name: Build Open Grind iOS IPA
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/open-grind-ios.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 180
+    steps:
+      - name: Select Xcode 27.0
+        run: |
+          ls /Applications | grep -i xcode
+          sudo xcode-select -s /Applications/Xcode_27.0.app/Contents/Developer
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-build-version
+      - name: Install Nix
+        uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+      - name: Install Bun
+        uses: oven-sh/setup-bun@v2
+      - name: Clone Open Grind source
+        run: git clone --depth 1 https://git.opengrind.org/open-grind/open-grind src
+      - name: Build sideload IPA
+        working-directory: src
+        run: bun run package:ios
+      - name: Show artifact
+        run: ls -lh src/src-tauri/target/release/artifacts/
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: open-grind-ios-ipa
+          path: src/src-tauri/target/release/artifacts/*.ipa
+      - name: Publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          IPA=$(ls src/src-tauri/target/release/artifacts/*.ipa)
+          gh release create "og-ipa-${{ github.run_number }}" "$IPA" \
+            --repo "${{ github.repository }}" \
+            --title "Open Grind iOS IPA build ${{ github.run_number }}" \
+            --notes "Built from https://git.opengrind.org/open-grind/open-grind with Xcode 27.0 on GitHub Actions. Ad-hoc signed sideload IPA, re-sign before install."
