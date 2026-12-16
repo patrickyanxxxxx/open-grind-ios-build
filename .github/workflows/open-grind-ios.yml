@@ -38,6 +38,11 @@ jobs:
           grep -rl 'org\.opengrind\.app' src/src-tauri/tauri.ios.conf.json src/src-tauri/gen/apple | \
             xargs sed -i '' 's/org\.opengrind\.app/org.opengrind.app.sideload/g'
           grep -rn 'org.opengrind.app' src/src-tauri/tauri.ios.conf.json
+      - name: Generate i18n files
+        working-directory: src
+        run: |
+          bun install
+          bun run gen:i18n
       - name: Commit local changes
         working-directory: src
         run: |
