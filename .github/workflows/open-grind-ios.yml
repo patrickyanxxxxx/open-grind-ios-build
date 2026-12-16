@@ -25,7 +25,7 @@ jobs:
       - name: Install Bun
         uses: oven-sh/setup-bun@v2
       - name: Clone Open Grind source
-        run: git clone --depth 1 --recurse-submodules https://git.opengrind.org/open-grind/open-grind src
+        run: git clone --branch v0.1.0-rc.2 --depth 1 --recurse-submodules https://git.opengrind.org/open-grind/open-grind src
       - name: Build sideload IPA
         working-directory: src
         run: bun run package:ios 2>&1 | tee ../build.log; test ${PIPESTATUS[0]} -eq 0
