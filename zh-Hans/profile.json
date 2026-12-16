@@ -324,6 +324,19 @@
 		"errors": {
 			"sendFailed": "举报发送失败"
 		},
+		"childSafety": {
+			"button": "举报儿童安全问题",
+			"guide": {
+				"title": "举报儿童安全问题",
+				"howTo": "要举报某个用户，请打开对方的资料或与对方的聊天，点击“{{button}}”。Grindr 安全团队会审核每一份举报。",
+				"danger": "如果儿童正面临紧急危险，请联系当地警方或紧急救援服务。",
+				"contact": "Open Grind 儿童安全联系方式：",
+				"standards": "Open Grind 儿童安全标准",
+				"a11y": {
+					"description": "如何在 Open Grind 举报儿童安全问题。"
+				}
+			}
+		},
 		"rightNowPost": {
 			"title": "举报帖子",
 			"a11y": {
