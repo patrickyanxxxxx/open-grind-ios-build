@@ -25,10 +25,16 @@ jobs:
       - name: Install Bun
         uses: oven-sh/setup-bun@v2
       - name: Clone Open Grind source
-        run: git clone --depth 1 https://git.opengrind.org/open-grind/open-grind src
+        run: git clone --depth 1 --recurse-submodules https://git.opengrind.org/open-grind/open-grind src
       - name: Build sideload IPA
         working-directory: src
-        run: bun run package:ios
+        run: bun run package:ios 2>&1 | tee ../build.log; test ${PIPESTATUS[0]} -eq 0
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
       - name: Show artifact
         run: ls -lh src/src-tauri/target/release/artifacts/
       - name: Upload artifact
