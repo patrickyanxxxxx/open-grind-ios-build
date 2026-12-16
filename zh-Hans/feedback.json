@@ -20,7 +20,8 @@
 		"http": "未收到 Grindr 的响应",
 		"requestBlocked": "Grindr 正在拦截你的请求",
 		"networkBlocked": "有东西在拦截你发往 Grindr 的请求",
-		"sessionStale": "会话刷新失败"
+		"sessionStale": "会话刷新失败",
+		"outOfReach": "这个资料距离太远，免费 Grindr 账号无法查看"
 	},
 	"apiErrorDisplay": {
 		"retryableFailure": "Grindr 出了点问题"

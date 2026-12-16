@@ -76,6 +76,7 @@
 		"status": {
 			"sending": "发送中…",
 			"notSent": "未发送",
+			"notSentOutOfReach": "未发送：距离太远，免费 Grindr 账号无法联系",
 			"readAt": "{{time}} 已读",
 			"sentAt": "{{time}} 已发送"
 		},
