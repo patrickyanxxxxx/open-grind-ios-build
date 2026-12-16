@@ -1,0 +1,395 @@
+{
+	"layout": {
+		"selectConversation": "选择一个对话开始聊天",
+		"a11y": {
+			"resizeList": "调整对话列表大小"
+		}
+	},
+	"messagePreview": {
+		"album": "相册",
+		"albumReaction": "回应了相册",
+		"expiringPhoto": "限时照片",
+		"expiringVideo": "限时视频",
+		"photo": "照片",
+		"photoReply": "回复了照片",
+		"unsent": "已撤回的消息",
+		"voiceMessage": "语音消息",
+		"video": "视频",
+		"videoCall": "视频通话",
+		"gaymoji": "Gaymoji",
+		"gif": "GIF",
+		"location": "位置",
+		"profile": "个人资料",
+		"rightNow": "立即约",
+		"message": "消息"
+	},
+	"notification": {
+		"message": "给你发了一条消息",
+		"picture": "给你发了一张图片",
+		"expiringImage": "给你发了一张限时图片",
+		"album": "分享了相册",
+		"albumReaction": "回应了你的相册",
+		"audio": "给你发了一条语音消息",
+		"video": "给你发了一个视频",
+		"gaymoji": "给你发了一个 Gaymoji",
+		"gif": "给你发了一个 GIF",
+		"location": "给你发了位置",
+		"you": "你"
+	},
+	"conversation": {
+		"bypassReason": {
+			"expiringPhotoLimit": "已达每日限时照片上限，继续发送需要 Grindr 订阅。",
+			"unsend": "撤回消息需要 Grindr 订阅。"
+		},
+		"navBar": {
+			"a11y": {
+				"navigation": "对话",
+				"back": "返回收件箱"
+			},
+			"distanceUnknown": "距离未知"
+		},
+		"errors": {
+			"loadFailed": "对话加载失败",
+			"refreshFailed": "消息刷新失败",
+			"loadMoreFailed": "更多消息加载失败"
+		},
+		"unavailable": "该对话已不可用"
+	},
+	"messages": {
+		"errors": {
+			"unsendFailed": "消息撤回失败",
+			"deleteFailed": "消息删除失败",
+			"reactFailed": "回应消息失败"
+		},
+		"scrollToBottomButton": {
+			"a11y": {
+				"label": "滚动到最新消息"
+			}
+		}
+	},
+	"message": {
+		"a11y": {
+			"actions": "消息操作",
+			"you": "你",
+			"inReplyTo": "回复"
+		},
+		"status": {
+			"sending": "发送中…",
+			"notSent": "未发送",
+			"readAt": "{{time}} 已读",
+			"sentAt": "{{time}} 已发送"
+		},
+		"contextMenu": {
+			"doubleTapToReact": "双击<fireIcon>用火焰回应</fireIcon>",
+			"a11y": {
+				"reactWithFire": "用火焰回应"
+			},
+			"reply": "回复",
+			"copy": "复制消息",
+			"copied": "消息已复制到剪贴板",
+			"deleteForMe": "仅为我删除",
+			"unsend": "撤回消息",
+			"report": "举报"
+		},
+		"reaction": {
+			"a11y": {
+				"fire": "火焰回应"
+			}
+		},
+		"albumContent": {
+			"a11y": {
+				"openReplied": "打开回复的相册内容",
+				"openReacted": "打开回应的相册内容",
+				"unavailable": "相册内容不可用"
+			}
+		},
+		"profilePhotoReply": {
+			"a11y": {
+				"open": "打开回复的头像照片",
+				"photo": "回复的头像照片"
+			},
+			"errors": {
+				"openFailed": "头像照片打开失败"
+			}
+		},
+		"unsent": "消息已撤回",
+		"unsupported": "不支持的消息类型：{{type}}",
+		"expiringImage": {
+			"expired": "照片已过期",
+			"errors": {
+				"loadFailed": "限时照片加载失败",
+				"openFailed": "限时照片打开失败"
+			}
+		},
+		"voice": {
+			"a11y": {
+				"play": "播放语音消息",
+				"pause": "暂停语音消息",
+				"position": "语音消息进度",
+				"positionValue": "{{position}} / {{length}}"
+			},
+			"errors": {
+				"playFailed": "语音消息播放失败",
+				"decoderMissing": "播放语音消息需要 AAC 解码器，此系统未安装",
+				"codecsGuide": "如何安装"
+			}
+		},
+		"video": {
+			"a11y": {
+				"play": "播放限时视频"
+			},
+			"errors": {
+				"loadFailed": "限时视频加载失败",
+				"openFailed": "限时视频打开失败"
+			}
+		},
+		"gif": {
+			"fromGiphy": "来自 GIPHY 的 GIF",
+			"tapToLoad": "点按加载",
+			"clickToLoad": "点击加载"
+		},
+		"location": {
+			"title": "位置",
+			"openMap": "打开地图"
+		}
+	},
+	"conversations": {
+		"a11y": {
+			"loadingMore": "正在加载更多对话"
+		},
+		"errors": {
+			"refreshFailed": "对话刷新失败",
+			"syncFailed": "收件箱更新失败",
+			"markReadFailed": "标记为已读失败",
+			"pinFailed_one": "对话置顶失败",
+			"pinFailed_other": "{{count}} 个对话置顶失败",
+			"unpinFailed_one": "取消置顶失败",
+			"unpinFailed_other": "{{count}} 个对话取消置顶失败",
+			"muteFailed_one": "对话静音失败",
+			"muteFailed_other": "{{count}} 个对话静音失败",
+			"unmuteFailed_one": "取消静音失败",
+			"unmuteFailed_other": "{{count}} 个对话取消静音失败",
+			"deleteFailed_one": "对话删除失败",
+			"deleteFailed_other": "{{count}} 个对话删除失败",
+			"loadMoreFailed": "更多对话加载失败"
+		},
+		"empty": {
+			"title": "暂无对话",
+			"description": "去<gridLink>主页</gridLink>找人聊天吧。",
+			"filteredDescription": "没有符合这些筛选条件的对话。"
+		},
+		"row": {
+			"draft": "<draftPrefix>草稿：</draftPrefix> {{draft}}",
+			"previewUnavailable": "预览不可用",
+			"actions": {
+				"pin": "置顶",
+				"unpin": "取消置顶",
+				"mute": "静音",
+				"unmute": "取消静音"
+			},
+			"a11y": {
+				"actions": "对话操作",
+				"muted": "已静音",
+				"pinned": "已置顶"
+			}
+		},
+		"selectionBar": {
+			"a11y": {
+				"navigation": "选择",
+				"exit": "退出选择",
+				"actions": "选择操作"
+			},
+			"selected_one": "已选 {{count}} 项",
+			"selected_other": "已选 {{count}} 项",
+			"actions": {
+				"pin": "置顶所选",
+				"unpin": "取消置顶所选",
+				"mute": "静音所选",
+				"unmute": "取消静音所选",
+				"delete": "删除所选"
+			}
+		}
+	},
+	"deleteConversations": {
+		"one": {
+			"title": "删除对话？",
+			"description": "该对话只会从你这边删除，无法撤销。"
+		},
+		"many": {
+			"title_one": "删除 {{count}} 个对话？",
+			"title_other": "删除 {{count}} 个对话？",
+			"description_one": "这些对话只会从你这边删除，无法撤销。",
+			"description_other": "这些对话只会从你这边删除，无法撤销。"
+		}
+	},
+	"filters": {
+		"unread": "未读",
+		"a11y": {
+			"favoritesOnly": "仅看收藏",
+			"toolbar": "对话筛选"
+		}
+	},
+	"composer": {
+		"errors": {
+			"sendFailed": "消息发送失败"
+		},
+		"dropToSend": "松开发送",
+		"replyPreview": {
+			"a11y": {
+				"cancel": "取消回复"
+			}
+		},
+		"a11y": {
+			"send": "发送消息"
+		},
+		"attachments": {
+			"a11y": {
+				"add": "添加附件",
+				"title": "附件"
+			},
+			"tabs": {
+				"media": "媒体",
+				"albums": "相册",
+				"location": "位置"
+			},
+			"expiring": {
+				"off": "关闭",
+				"a11y": {
+					"toggle_one": "设置照片在 {{count}} 秒后过期",
+					"toggle_other": "设置照片在 {{count}} 秒后过期"
+				}
+			},
+			"actions": {
+				"send": "发送",
+				"share": "分享",
+				"unshare": "取消分享",
+				"sendLocation": "发送位置"
+			},
+			"media": {
+				"empty": {
+					"title": "暂无已发送的媒体"
+				},
+				"errors": {
+					"uploadFailed": "照片或视频上传失败",
+					"openPickerFailed": "选择器打开失败"
+				},
+				"sent": "已发送"
+			},
+			"albums": {
+				"empty": {
+					"title": "暂无相册",
+					"description": "你创建的相册会出现在这里，随时可以分享。"
+				}
+			},
+			"location": {
+				"a11y": {
+					"description": "拖动地图，把图钉放到你想分享的位置。"
+				}
+			}
+		},
+		"stickers": {
+			"a11y": {
+				"open": "GIF 和贴纸",
+				"title": "GIF 和贴纸"
+			},
+			"tabs": {
+				"gifs": "GIF",
+				"gaymoji": "Gaymoji"
+			},
+			"actions": {
+				"sendGif": "发送 GIF",
+				"sendGaymoji": "发送 Gaymoji"
+			},
+			"poweredByGiphy": "由 GIPHY 提供",
+			"gifs": {
+				"search": "搜索 GIF 或粘贴 GIPHY 链接…",
+				"empty": "未找到 GIF",
+				"linkedGif": "来自 GIPHY 链接的 GIF",
+				"a11y": {
+					"clearSearch": "清除搜索",
+					"loadingMore": "正在加载更多 GIF"
+				},
+				"errors": {
+					"loadFailed": "GIF 加载失败",
+					"loadMoreFailed": "更多 GIF 加载失败"
+				}
+			},
+			"gaymoji": {
+				"a11y": {
+					"categories": "Gaymoji 分类"
+				},
+				"sections": {
+					"wenChing": "Wen Ching",
+					"datingAndSex": "约会与性",
+					"body": "身体",
+					"profile": "个人资料",
+					"holidays": "节日",
+					"objects": "物品",
+					"mood": "心情",
+					"other": "其他"
+				},
+				"errors": {
+					"loadFailed": "Gaymoji 加载失败"
+				}
+			}
+		},
+		"voiceMessage": {
+			"a11y": {
+				"record": "录制语音消息",
+				"recording": "正在录制语音消息",
+				"send": "发送语音消息",
+				"stopped": "录音已停止"
+			},
+			"slideToCancel": "滑动取消",
+			"errors": {
+				"permissionBlocked": "麦克风权限被拒绝。请在系统设置中更改，以便录制语音消息。",
+				"openSettings": "设置",
+				"noMicrophone": "未找到麦克风",
+				"muted": "麦克风已关闭或静音。打开后才能录制语音消息。",
+				"busy": "麦克风正被其他应用或通话占用",
+				"startFailed": "录音启动失败",
+				"deviceLost": "麦克风已断开，录音已停止",
+				"interrupted": "录音被中断",
+				"silenced": "系统已将麦克风静音，录音已停止",
+				"hidden": "Open Grind 已离开屏幕，录音已停止",
+				"failed": "录音因出错已停止",
+				"sendFailed": "语音消息发送失败"
+			}
+		},
+		"sendMedia": {
+			"a11y": {
+				"title": {
+					"photo": "待发送照片的预览",
+					"video": "待发送视频的预览",
+					"photos_one": "待发送的 {{count}} 张照片预览",
+					"photos_other": "待发送的 {{count}} 张照片预览",
+					"videos_one": "待发送的 {{count}} 个视频预览",
+					"videos_other": "待发送的 {{count}} 个视频预览",
+					"photosAndVideos_one": "待发送的 {{count}} 个照片和视频预览",
+					"photosAndVideos_other": "待发送的 {{count}} 个照片和视频预览"
+				},
+				"preview": "待发送"
+			},
+			"errors": {
+				"previewFailed": "无法读取该照片"
+			}
+		}
+	},
+	"keyboardMedia": {
+		"errors": {
+			"readFailed": "无法读取键盘发送的内容",
+			"notInChat": "贴纸只能在聊天中发送"
+		}
+	},
+	"giphy": {
+		"badge": "GIF",
+		"consent": {
+			"title": "启用 GIPHY？",
+			"description": "搜索、发送和查看来自 GIPHY 的 GIF。GIPHY 会看到你的 IP 地址、搜索内容及其语言、加载了哪些 GIF，以及你在使用 Grindr 应用。",
+			"privacyPolicy": "隐私政策",
+			"errors": {
+				"saveFailed": "GIPHY 启用失败"
+			}
+		}
+	}
+}

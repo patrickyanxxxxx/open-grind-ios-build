@@ -1,0 +1,213 @@
+{
+	"actions": {
+		"close": "关闭",
+		"cancel": "取消",
+		"continue": "继续",
+		"delete": "删除",
+		"retry": "重试",
+		"copyError": "复制错误详情",
+		"learnMore": "了解更多",
+		"save": "保存",
+		"signOut": "退出登录"
+	},
+	"time": {
+		"justNow": "刚刚",
+		"minutes_one": "{{count}} 分钟",
+		"minutes_other": "{{count}} 分钟",
+		"hours_one": "{{count}} 小时",
+		"hours_other": "{{count}} 小时",
+		"yesterday": "昨天",
+		"today": "今天"
+	},
+	"format": {
+		"range": "{{min}}–{{max}}"
+	},
+	"units": {
+		"feetInches": "{{feet}}′{{inches}}″"
+	},
+	"unimplemented": {
+		"title": "未实现"
+	},
+	"someone": "某人",
+	"newNotification": "新通知",
+	"carousel": {
+		"a11y": {
+			"carouselRole": "轮播",
+			"slideRole": "幻灯片"
+		}
+	},
+	"commandDialog": {
+		"a11y": {
+			"title": "命令中心",
+			"description": "搜索要运行的命令。"
+		}
+	},
+	"spinner": {
+		"a11y": {
+			"loading": "加载中"
+		}
+	},
+	"updates": {
+		"checkAutomatically": "自动检查更新"
+	},
+	"desktopEntry": {
+		"errors": {
+			"addFailed": "无法将 Open Grind 添加到应用菜单",
+			"removeFailed": "无法将 Open Grind 从应用菜单移除"
+		}
+	},
+	"sections": {
+		"interest": "兴趣"
+	},
+	"filters": {
+		"noResults": "无结果",
+		"notSpecified": "未填写",
+		"online": "在线",
+		"rightNow": "立即约",
+		"position": {
+			"label": "角色",
+			"a11y": {
+				"toggle": "按角色筛选"
+			}
+		},
+		"distance": {
+			"label": "距离",
+			"a11y": {
+				"toggle": "按距离筛选"
+			}
+		},
+		"favorites": "收藏",
+		"fresh": "新面孔",
+		"haventChattedToday": "今天还没聊过",
+		"age": {
+			"label": "年龄"
+		},
+		"height": {
+			"label": "身高"
+		},
+		"weight": {
+			"label": "体重"
+		},
+		"genders": {
+			"label": "性别"
+		},
+		"tags": {
+			"label": "标签"
+		},
+		"photos": {
+			"label": "照片",
+			"hasPhotos": "有照片",
+			"hasFacePics": "有露脸照",
+			"hasAlbums": "有相册"
+		},
+		"options": {
+			"tribes": "他所属的类型",
+			"tribesImInto": "他喜欢的类型",
+			"bodyType": "体型",
+			"relationshipStatus": "感情状态",
+			"acceptNsfwPics": "接受大尺度照片",
+			"lookingFor": "寻找",
+			"meetAt": "见面地点"
+		},
+		"a11y": {
+			"applied": "已应用"
+		}
+	},
+	"media": {
+		"errors": {
+			"unsupportedFile": "该文件不是照片或视频",
+			"linkNotMedia": "该链接不是照片或视频",
+			"linkTooLarge": "该文件太大，无法添加",
+			"readFailed": "无法读取该文件",
+			"linkFailed": "无法下载该图片",
+			"videosNotAllowed": "这里不能添加视频",
+			"videoUnreadable": "无法读取该视频的格式",
+			"photoTooLarge": "超过 {{megabytes}} MB 的照片无法上传",
+			"notAPhoto": "这里只能发送照片",
+			"photoSizeUnreadable": "无法读取该照片的大小",
+			"photoUnloadable": "该照片无法加载",
+			"photoDamaged": "照片无法读取或已损坏",
+			"heicUnsupported": "此平台暂不支持 HEIC 照片",
+			"photoUndecodable": "照片无法解码",
+			"outsideReadableFolders": "该文件不在本应用可读取的文件夹内",
+			"pickedItemsLoadFailed_one": "所选项目中有 {{count}} 个加载失败",
+			"pickedItemsLoadFailed_other": "所选项目中有 {{count}} 个加载失败"
+		},
+		"uploadPhotosOrVideos": "上传照片或视频",
+		"drop": {
+			"onlyPhotosAndVideos": "这里只能拖放照片和视频",
+			"onlyPhotos": "这里只能拖放照片"
+		},
+		"slots": {
+			"a11y": {
+				"removed": "{{label}}，已标记为移除",
+				"reorderHint": "要移动它，请按空格键，用方向键移动，再按一次空格键",
+				"lifted": "已在 {{position}} / {{total}} 处拿起",
+				"moved": "已移动到 {{position}} / {{total}}",
+				"dropped": "已放在 {{position}} / {{total}}",
+				"cancelled": "移动已取消",
+				"move": "移动：{{label}}",
+				"place": "放在 {{position}} / {{total}}",
+				"cancelMove": "取消移动"
+			}
+		}
+	},
+	"albumShare": {
+		"errors": {
+			"shareFailed": "相册分享失败",
+			"unshareFailed": "取消分享相册失败"
+		}
+	},
+	"profileList": {
+		"unavailable": "资料不可用",
+		"profileId": "ID：{{id}}",
+		"errors": {
+			"loadFailed": "个人资料加载失败"
+		},
+		"a11y": {
+			"profileId": "ID {{id}}",
+			"toggle": "{{label}}：{{name}}",
+			"loadingProfile": "正在加载个人资料"
+		}
+	},
+	"location": {
+		"permissionReason": "Open Grind 会使用你的位置，在主页显示附近的人；当你选择时，也会在聊天中分享位置。",
+		"errors": {
+			"saveFailed": "位置保存失败"
+		}
+	},
+	"microphone": {
+		"permissionReason": "Open Grind 会使用你的麦克风，录制你在聊天中发送的语音消息。"
+	},
+	"genders": {
+		"errors": {
+			"loadFailed": "性别加载失败"
+		}
+	},
+	"tags": {
+		"searchPlaceholder": "搜索标签…"
+	},
+	"profileFields": {
+		"healthPractices": "健康防护"
+	},
+	"profileSections": {
+		"stats": "基本资料",
+		"expectations": "期望",
+		"health": "健康",
+		"socials": "社交账号"
+	},
+	"chat": {
+		"writeMessage": "输入消息…"
+	},
+	"addons": {
+		"fdroidNotice": "安装它即表示你选择绕过 F-Droid 的检查。"
+	},
+	"viewability": {
+		"errors": {
+			"blockFailed": "拉黑失败",
+			"unblockFailed": "取消拉黑失败",
+			"hideFailed": "隐藏失败",
+			"unhideFailed": "取消隐藏失败"
+		}
+	}
+}

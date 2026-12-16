@@ -1,0 +1,55 @@
+{
+	"commandCenter": {
+		"placeholder": "输入命令…",
+		"empty": "未知命令",
+		"a11y": {
+			"list": "建议…"
+		},
+		"suggestions": {
+			"heading": "建议",
+			"openProfileById": "以 {{prefix}} 开头，按 ID 打开资料",
+			"filterGrid": "以 {{prefix}} 开头，筛选 Grid",
+			"quickGoTo": "以 {{prefix}} 开头，快速前往",
+			"setLocationByGeohash": "以 {{prefix}} 开头，用 geohash 设置位置"
+		}
+	},
+	"trigger": {
+		"controlKey": "Ctrl"
+	},
+	"filterGrid": {
+		"heading": "筛选 Grid…",
+		"hint": "输入 Grid 查询，例如 {{example}}",
+		"applyHint_one": "按回车应用 {{count}} 个筛选条件",
+		"applyHint_other": "按回车应用 {{count}} 个筛选条件",
+		"fixHint": "修正高亮的筛选条件后再应用",
+		"yes": "是",
+		"no": "否",
+		"errors": {
+			"unknownFilter": "未知筛选条件",
+			"expectedBoolean": "应为 {{trueValue}} 或 {{falseValue}}",
+			"notANumber": "不是数字",
+			"outOfRange": "须在 {{min}} 到 {{max}} 之间",
+			"rangeSyntax": "用 min-max 格式，例如 {{example}}",
+			"noValues": "没有值",
+			"unknownValue": "未知的值「{{value}}」",
+			"invalidGenderId": "无效的性别 ID「{{value}}」",
+			"applyFailed": "应用筛选失败"
+		}
+	},
+	"openProfileById": {
+		"heading": "按 ID 打开资料…",
+		"hint": "输入要搜索的资料 ID"
+	},
+	"quickGoTo": {
+		"heading": "快速前往…"
+	},
+	"setLocationByGeohash": {
+		"heading": "用 geohash 设置位置…",
+		"copyCurrent": "复制当前选中的位置：{{geohash}}",
+		"copied": "位置已复制到剪贴板",
+		"hint": "输入 {{length}} 位的 geohash 设置位置",
+		"errors": {
+			"copyFailed": "复制位置失败"
+		}
+	}
+}

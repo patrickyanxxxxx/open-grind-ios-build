@@ -1,0 +1,286 @@
+{
+	"grid": {
+		"a11y": {
+			"loadingMore": "加载更多资料",
+			"loadingProfile": "加载资料"
+		},
+		"empty": {
+			"noProfiles": {
+				"title": "没找到人",
+				"description": "试试改一下或重置筛选。"
+			},
+			"noMatchingFavorites": {
+				"description": "没有收藏符合这些筛选条件。"
+			},
+			"noFavorites": {
+				"title": "还没有收藏",
+				"description": "点对方资料上的星标，就能把他存到这里。"
+			},
+			"resetFilters": "重置筛选"
+		},
+		"errors": {
+			"loadMoreFailed": "加载更多资料失败",
+			"loadProfileFailed": "加载资料失败",
+			"refreshFailed": "刷新资料失败"
+		},
+		"searchFilters": {
+			"errors": {
+				"loadFailed": "加载筛选失败",
+				"updateFailed": "保存筛选失败"
+			}
+		}
+	},
+	"locationChange": {
+		"a11y": {
+			"change": "更改位置",
+			"autoUpdating": "位置正在自动更新"
+		}
+	},
+	"locationEmpty": {
+		"title": "选择位置",
+		"description": "用当前位置，或在地图上选一个位置，找附近的人。",
+		"useCurrentLocation": "使用当前位置",
+		"pickManually": "在地图上选"
+	},
+	"gridFilters": {
+		"title": "筛选"
+	},
+	"quickFilters": {
+		"a11y": {
+			"allFilters": "全部筛选",
+			"toolbar": "快捷筛选"
+		}
+	},
+	"filters": {
+		"noMin": "无下限",
+		"noMax": "无上限",
+		"ageAndOver_one": "{{count}} 岁及以上",
+		"ageAndOver_other": "{{count}} 岁及以上",
+		"withinDistance": "{{distance}} 以内",
+		"apply": "应用",
+		"reset": "重置",
+		"less": "更少",
+		"more": "更多",
+		"age": {
+			"a11y": {
+				"minimum": "最小年龄",
+				"maximum": "最大年龄",
+				"toggle": "按年龄筛选"
+			}
+		},
+		"height": {
+			"a11y": {
+				"minimum": "最小身高",
+				"maximum": "最大身高"
+			}
+		},
+		"weight": {
+			"a11y": {
+				"minimum": "最小体重",
+				"maximum": "最大体重"
+			}
+		},
+		"distance": {
+			"a11y": {
+				"maximum": "最大距离"
+			}
+		},
+		"tags": {
+			"selected_one": "已选 {{count}} 个",
+			"selected_other": "已选 {{count}} 个",
+			"truncated": {
+				"matches_one": "有 {{count}} 个标签匹配。",
+				"matches_other": "有 {{count}} 个标签匹配。",
+				"shown_one": "显示前 {{count}} 个，继续输入缩小范围。",
+				"shown_other": "显示前 {{count}} 个，继续输入缩小范围。"
+			},
+			"noMatches": "没有标签匹配「{{query}}」",
+			"errors": {
+				"loadFailed": "加载标签失败"
+			}
+		}
+	},
+	"rightNow": {
+		"filters": {
+			"errors": {
+				"loadFailed": "加载 Right Now 筛选失败",
+				"updateFailed": "更新 Right Now 筛选失败"
+			},
+			"sort": {
+				"newest": "最新",
+				"distance": "距离"
+			},
+			"a11y": {
+				"sort": "排序：{{sort}}"
+			},
+			"hosting": {
+				"label": "有地方",
+				"hosting": "有地方",
+				"notHosting": "没地方",
+				"a11y": {
+					"toggle": "按是否有地方筛选"
+				}
+			}
+		},
+		"feed": {
+			"newPosts": "新帖子",
+			"errors": {
+				"refreshFailed": "刷新 Right Now 失败"
+			}
+		},
+		"empty": {
+			"noResults": {
+				"description": "没有帖子符合这些筛选条件。"
+			},
+			"noPosts": {
+				"title": "还没有帖子",
+				"description": "附近没人在用 Right Now。",
+				"noOneElse": "附近没有其他人在用 Right Now。",
+				"joinFirst": "附近没人在用 Right Now，加入做第一个。"
+			}
+		},
+		"post": {
+			"joined": "{{name}} 已加入",
+			"joinedAnonymous": "已加入",
+			"discreet": "低调帖子",
+			"age_one": "{{count}} 岁",
+			"age_other": "{{count}} 岁",
+			"underReview": "审核中",
+			"edit": "编辑",
+			"message": "发消息",
+			"hosting": "有地方",
+			"a11y": {
+				"viewProfile": "查看 {{name}} 的资料",
+				"viewProfileAnonymous": "查看资料",
+				"message": "给 {{name}} 发消息",
+				"edit": "编辑你的帖子",
+				"report": "举报帖子"
+			}
+		},
+		"photo": {
+			"alt": "帖子照片",
+			"mayContainNudity": "可能含裸露内容",
+			"a11y": {
+				"open": "打开照片"
+			}
+		},
+		"timeLeft": {
+			"seconds": "{{seconds}}秒",
+			"minutes": "{{minutes}}分钟",
+			"hours": "{{hours}}小时",
+			"hoursMinutes": "{{hours}}小时{{minutes}}分钟"
+		},
+		"join": {
+			"label": "加入",
+			"allowance_one": "剩 {{count}} 次",
+			"allowance_other": "剩 {{count}} 次",
+			"allowanceNone": "剩 0 次",
+			"a11y": {
+				"withAllowance": "加入 · {{allowance}}",
+				"exhausted": "加入 · {{allowance}}。这个区域的免费帖子已用完"
+			},
+			"running": {
+				"active": "还剩 {{time}}",
+				"off": "已关闭 · {{time}}",
+				"a11y": {
+					"active": "你的 Right Now 帖子，还剩 {{time}}",
+					"off": "你的 Right Now 帖子，已关闭，还剩 {{time}}"
+				}
+			},
+			"confirm": {
+				"title": "加入 Right Now？",
+				"description": "在你发帖之前，会显示为「已加入」。",
+				"join": "立即加入"
+			}
+		},
+		"sheet": {
+			"title": "Right Now",
+			"status": {
+				"active": "进行中 · 还剩 {{time}}",
+				"off": "已关闭 · 还剩 {{time}}"
+			},
+			"a11y": {
+				"visible": "显示我的帖子"
+			},
+			"text": {
+				"label": "文字",
+				"placeholder": "你在找什么？"
+			},
+			"hosting": "有地方",
+			"rejected": {
+				"textAndPhoto": "你的文字和照片都被拒绝了",
+				"photo": "你的照片被拒绝了",
+				"text": "你的文字被拒绝了",
+				"noReason": "没有给出原因。"
+			},
+			"rejectReason": {
+				"bullying": "霸凌",
+				"selfHarm": "自残",
+				"drugPatterns": "毒品相关",
+				"hateSpeech": "仇恨言论",
+				"sexSolicitation": "招揽性交易",
+				"spamDisruption": "垃圾信息/扰乱秩序",
+				"underage": "涉及未成年人的内容",
+				"other": "其他"
+			},
+			"location": {
+				"showOnMap": "在地图上显示我",
+				"accuracy": "位置精度",
+				"radius": "约 {{distance}} 以内"
+			},
+			"photo": {
+				"label": "照片",
+				"altRejected": "帖子照片，已被拒绝",
+				"remove": "移除照片",
+				"keep": "保留照片",
+				"uploading": "正在上传照片",
+				"add": "添加照片",
+				"upload": "上传照片",
+				"addToPost": "添加到帖子",
+				"errors": {
+					"uploadFailed": "上传照片失败",
+					"pickerFailed": "打不开照片选择器",
+					"tooSmall": "这张照片太小了"
+				}
+			}
+		},
+		"ownPost": {
+			"errors": {
+				"joinFailed": "加入 Right Now 失败",
+				"saveFailed": "保存帖子失败",
+				"turnOffFailed": "关闭 Right Now 失败",
+				"turnOnFailed": "开启 Right Now 失败"
+			},
+			"noFreePosts": "这个区域的免费帖子已用完",
+			"alreadyRunning": "你已经有一个帖子在运行了",
+			"rejected": "你的帖子被拒绝了",
+			"why": "为什么？"
+		}
+	},
+	"locationChooser": {
+		"map": {
+			"zoomIn": "放大",
+			"zoomOut": "缩小",
+			"selectedLocation": "已选位置",
+			"attribution": "OpenStreetMap 贡献者"
+		},
+		"autoUpdate": "用 GPS 自动更新",
+		"searchPlaceholder": "搜索地点…",
+		"a11y": {
+			"title": "选择位置",
+			"description": "拖动地图，把图钉放到你想浏览的位置。",
+			"locateMe": "回到当前位置",
+			"results": "地点"
+		}
+	},
+	"location": {
+		"permissionDenied": "位置权限被拒绝。请在系统设置里更改，才能用 GPS。",
+		"preciseLocationOff": "精确位置已关闭。请在系统设置里打开，才能用 GPS。",
+		"locationServicesOff": "定位服务已关闭或受限。请在系统设置里打开，才能用 GPS。",
+		"openSettings": "设置",
+		"errors": {
+			"locateFailed": "获取当前位置失败",
+			"autoUpdateFailed": "自动更新位置失败"
+		}
+	}
+}

@@ -1,0 +1,391 @@
+{
+	"subpage": {
+		"titles": {
+			"account": "账户设置",
+			"privacy": "隐私",
+			"blocked": "已拉黑用户",
+			"hidden": "已隐藏用户",
+			"albums": "我的相册",
+			"newAlbum": "新建相册",
+			"editAlbum": "编辑相册",
+			"app": "应用设置",
+			"language": "语言",
+			"notifications": "通知",
+			"credits": "致谢与许可证",
+			"profile": "编辑资料"
+		}
+	},
+	"setting": {
+		"errors": {
+			"saveFailed": "无法保存设置"
+		}
+	},
+	"preferences": {
+		"reset": "重置",
+		"errors": {
+			"loadFailed": "无法加载应用设置。重置为默认值？"
+		}
+	},
+	"me": {
+		"profile": {
+			"viewProfile": "查看你的资料",
+			"errors": {
+				"loadNameFailed": "无法加载名称"
+			}
+		},
+		"signOut": {
+			"title": "退出登录？",
+			"description": "确定要退出登录吗？你随时可以重新登录。"
+		},
+		"socials": {
+			"website": "Open Grind 网站",
+			"sourceCode": "Open Grind 源代码",
+			"announcements": "Open Grind 公告",
+			"discussion": "Open Grind 讨论",
+			"telegram": {
+				"title": "Telegram 频道为半官方",
+				"description": "你即将访问一个 Telegram 频道，它是托管在 Matrix 上的官方公告房间的便捷镜像。",
+				"openTelegram": "打开 Telegram 频道",
+				"joinMatrix": "加入官方 Matrix 房间"
+			}
+		}
+	},
+	"account": {
+		"email": "邮箱",
+		"password": "密码",
+		"deleteAccount": "删除账户",
+		"unimplemented": "账户设置尚未实现。在 {{issueLink}} 中关注进度。"
+	},
+	"privacy": {
+		"showDistance": {
+			"title": "显示我的距离",
+			"description": "以距离形式向其他用户透露你的大致位置，例如 {{distance}}。"
+		}
+	},
+	"blocked": {
+		"empty": {
+			"title": "没有已拉黑的用户",
+			"description": "你拉黑的人会显示在这里。"
+		},
+		"a11y": {
+			"toggle": "已拉黑"
+		}
+	},
+	"hidden": {
+		"empty": {
+			"title": "没有已隐藏的用户",
+			"description": "你隐藏的人会显示在这里。"
+		},
+		"a11y": {
+			"toggle": "已隐藏"
+		}
+	},
+	"app": {
+		"showMatureContent": {
+			"title": "显示成人内容",
+			"description": "我已满 18 岁，想看裸露内容。"
+		},
+		"sections": {
+			"display": "显示",
+			"privacy": "隐私",
+			"security": "安全",
+			"updates": "更新"
+		},
+		"sectionDescriptions": {
+			"display": {
+				"withHaptics": "单位、模糊程度、触感反馈",
+				"withoutHaptics": "单位、模糊程度"
+			},
+			"notifications": {
+				"android": "推送通知、通知类别",
+				"desktop": "通知类别"
+			},
+			"privacy": "消息已读、资料浏览、GIPHY",
+			"security": {
+				"iconAndName": "应用图标与名称、PIN",
+				"iconOnly": "应用图标、PIN"
+			}
+		},
+		"language": {
+			"helpTranslate": "帮助翻译 Open Grind"
+		},
+		"units": {
+			"title": "单位",
+			"description": "选择距离、身高和体重的显示方式。",
+			"metric": "公制",
+			"imperial": "英制"
+		},
+		"backdropBlur": {
+			"title": "背景模糊",
+			"quality": {
+				"off": "关闭",
+				"min": "低",
+				"medium": "中",
+				"max": "完整"
+			},
+			"description": {
+				"off": "不模糊。栏和菜单改用纯色底。",
+				"min": "栏和菜单后方有一层轻微模糊。",
+				"medium": "更柔和的渐变模糊。适合较旧的设备。",
+				"max": "完整的渐变模糊。"
+			},
+			"unsupported": "此系统无法模糊背景，因此模糊始终关闭。",
+			"trialPending": "正在根据你的滚动自动选择。",
+			"automatic": "已为此设备自动选择。"
+		},
+		"hapticFeedback": {
+			"title": "触感反馈",
+			"description": "在交互时使用触感引擎。"
+		},
+		"appsMenuEntry": {
+			"title": "在应用菜单中显示",
+			"description": "将 Open Grind 添加到应用菜单，这样它会出现在启动器中并显示图标。"
+		},
+		"stayOnline": {
+			"title": "应用打开时保持在线",
+			"description": "应用打开期间，在后台自动刷新你的在线状态。"
+		},
+		"revealMessageRead": {
+			"title": "公开已读状态",
+			"description": "让别人知道你已读了他们的消息。你的已读回执不受影响。"
+		},
+		"revealProfileViews": {
+			"title": "公开资料浏览",
+			"description": "让别人知道你看过他们的资料。你的资料浏览记录不受影响。"
+		},
+		"giphy": {
+			"title": "启用 GIPHY",
+			"description": "搜索、发送和查看来自 GIPHY 的 GIF。GIPHY 会看到你的 IP 地址、你的搜索内容及其语言、加载了哪些 GIF，以及你在使用 Grindr 应用。"
+		},
+		"discreetAppIcon": {
+			"title": "低调应用图标",
+			"description": "更改 Open Grind 在主屏幕和应用列表中的样子。",
+			"unimplemented": "低调应用图标尚未实现。在 {{issueLink}} 中关注进度。",
+			"stillShown": {
+				"android": "应用名称仍会显示在通知和系统设置中。",
+				"macos": "应用名称仍会显示在菜单栏、通知和系统设置中。如果 Dock 里还是旧图标或旧名称，在 Dock 中按住 Command 点按它。",
+				"windows": "应用名称仍会显示在任务管理器中。",
+				"linux": "应用名称仍会显示在任务管理器中。",
+				"ios": "应用名称仍会显示在图标下方、通知中和 App 资源库中。"
+			},
+			"hideName": {
+				"title": "要隐藏名称：",
+				"dock": "将应用移到 Dock，Dock 不显示名称。",
+				"largeIcons": "在 iOS 18 或更高版本上，开启大图标模式，大图标不显示名称：长按主屏幕，然后点按“编辑”和“自定”。",
+				"hideApp": "在 iOS 18 或更高版本上隐藏应用：长按其图标，点按“需要 Face ID”，然后点按“隐藏并需要 Face ID”。"
+			},
+			"renameNeedsAdmin": "重命名应用需要管理员账户。",
+			"restart": {
+				"android": "Open Grind 将以 {{appName}} 的身份重新启动。主屏幕快捷方式已被移除，请从应用抽屉重新添加。",
+				"macos": "Open Grind 将重新启动并将自己重命名为 {{appName}}。"
+			},
+			"confirm": {
+				"title": "更改应用图标？",
+				"change": "更改"
+			},
+			"errors": {
+				"changeFailed": "无法更改应用图标",
+				"nameTaken": "此文件夹中已有名为 {{appName}} 的应用",
+				"renameNeedsAdmin": "图标已更改，但重命名应用需要管理员账户"
+			}
+		},
+		"pin": {
+			"title": "PIN",
+			"unimplemented": "PIN 锁尚未实现。在 {{issueLink}} 中关注进度。"
+		},
+		"privacyPolicy": "隐私政策"
+	},
+	"notifications": {
+		"unsupported": "此平台尚不支持通知。",
+		"enable": "启用通知",
+		"mode": {
+			"addon": {
+				"title": "FCM 服务插件",
+				"description": "通过 Firebase 即时接收 Grindr 通知。需要 Google Play 服务或 microG。"
+			},
+			"relay": {
+				"title": "{{host}} + UnifiedPush",
+				"description": "Open Grind 提供的免费、安全、私密服务。需要 UnifiedPush 应用，例如 ntfy。",
+				"selfHostedDescription": "需要 UnifiedPush 应用，例如 ntfy。",
+				"apple": {
+					"description": "Open Grind 提供的免费、安全、私密服务。"
+				}
+			},
+			"slow": {
+				"title": "慢速模式",
+				"description": "使用 Android 原生调度器，在后台定期轮询新通知。"
+			},
+			"recommended": "推荐",
+			"a11y": {
+				"group": "投递方式"
+			}
+		},
+		"categories": {
+			"messages": "新消息",
+			"taps": "收到的轻拍",
+			"unavailableInSlowMode": "慢速模式下不可用",
+			"errors": {
+				"saveFailed": "无法保存通知设置"
+			}
+		},
+		"consent": {
+			"title": "开启通知？",
+			"body": "Open Grind 的服务器会安全地处理你的 Grindr 通知，这些通知可能会暴露你的性取向。随时关闭通知即可撤回同意。",
+			"selfHostedBody": "{{host}} 会处理你的 Grindr 通知，这些通知可能会暴露你的性取向。随时关闭通知即可撤回同意。",
+			"privacyPolicy": "隐私政策",
+			"agree": "同意并继续",
+			"progress": {
+				"checkingServer": "正在检查服务器…",
+				"waitingForDistributor": "正在等待你的 UnifiedPush 应用…",
+				"sendingProof": "正在发送测试通知…",
+				"waitingForProof": "正在等待测试通知…",
+				"waitingForToken": "正在等待 Google…"
+			},
+			"apple": {
+				"body": "Open Grind 的服务器会安全地处理你的 Grindr 通知，这些通知可能会暴露你的性取向，并通过位于美国的 Apple 发送，在那里欧盟数据保护可能不适用。随时关闭通知即可撤回同意。",
+				"selfHostedBody": "{{host}} 会处理你的 Grindr 通知，这些通知可能会暴露你的性取向，并通过位于美国的 Apple 发送，在那里欧盟数据保护可能不适用。随时关闭通知即可撤回同意。"
+			}
+		},
+		"addon": {
+			"title": "安装推送通知插件",
+			"description": "要启用快速模式，请安装 Open Grind FCM 服务。它包含 Google 的专有 Firebase 库，需要 Google Play 服务或 microG，因此默认不安装。"
+		},
+		"helper": {
+			"title": "快速模式",
+			"notInstalled": "需要 Open Grind Notifications 应用",
+			"unavailable": "此版本不可用",
+			"off": "通过 Open Grind Notifications 即时接收通知",
+			"pairing": "正在等待 Open Grind Notifications",
+			"paired": "由 Open Grind Notifications 推送",
+			"missing": "未安装 Open Grind Notifications",
+			"actions": {
+				"turnOn": "开启",
+				"turnOff": "关闭",
+				"pairAgain": "重新配对",
+				"turnOnAgain": "再次开启"
+			}
+		}
+	},
+	"credits": {
+		"specialThanks": "特别感谢",
+		"highlights": {
+			"svelte": "感谢 {{projectLink}} 提供超棒的 UI 构建框架！",
+			"svelteKit": "感谢 {{projectLink}} 提供超棒的前端框架！",
+			"tauri": "感谢 {{projectLink}} 提供跨平台框架！",
+			"photoSwipe": "感谢 {{projectLink}} 提供超棒的灯箱组件！",
+			"sveaflet": "感谢 {{projectLink}} 提供超棒的地图组件！",
+			"svelteSonner": "感谢 {{projectLink}} 提供超棒的 Toast 组件！",
+			"tailwindCss": "感谢 {{projectLink}} 提供能快速给 UI 做样式的框架！",
+			"zod": "感谢 {{projectLink}} 提供超棒的模式校验库！",
+			"shadcnSvelte": "感谢 {{projectLink}} 重新打造了超棒的 shadcn/ui！",
+			"bitsUi": "感谢 {{projectLink}} 提供超棒的 Svelte UI 组件库！",
+			"emblaCarouselSvelte": "感谢 {{projectLink}} 提供超棒的图片轮播库！",
+			"phosphorSvelte": "感谢 {{projectLink}} 提供超棒的 Phosphor 图标集！",
+			"vaulSvelte": "感谢 {{projectLink}} 提供超棒的抽屉组件！"
+		},
+		"sections": {
+			"webPackages": "Web 包",
+			"rustCrates": "Rust Crates",
+			"platformLibraries": "{{platform}} 库"
+		},
+		"license": "{{license}} 许可证",
+		"licenseWithVersions": "{{license}} 许可证 · {{versions}}",
+		"suggestEdit": "建议修改",
+		"errors": {
+			"loadFailed": "无法加载致谢。请重试。"
+		}
+	},
+	"profile": {
+		"sections": {
+			"photos": "照片",
+			"basics": "基本资料",
+			"about": "关于"
+		},
+		"photos": {
+			"add": "添加照片",
+			"upload": "上传照片",
+			"submit": "添加到资料",
+			"dropToAdd": "松开以添加照片",
+			"a11y": {
+				"slot": "第 {{slot}} 个位置的资料照片",
+				"slotAwaitingReview": "第 {{slot}} 个位置的资料照片，等待审核",
+				"removeSlot": "移除第 {{slot}} 个位置的资料照片",
+				"keepSlot": "保留第 {{slot}} 个位置的资料照片",
+				"uploading": "正在上传资料照片"
+			},
+			"errors": {
+				"dailyLimit": "你已达到今天新资料照片的上限",
+				"openPickerFailed": "无法打开照片选择器",
+				"uploadFailed": "无法上传照片",
+				"leftOut": {
+					"title_one": "{{count}} 张照片未添加",
+					"title_other": "{{count}} 张照片未添加",
+					"description_one": "资料最多可放 {{count}} 张照片。",
+					"description_other": "资料最多可放 {{count}} 张照片。"
+				}
+			}
+		},
+		"fields": {
+			"displayName": "显示名称",
+			"age": "年龄",
+			"showAge": "显示我的年龄",
+			"position": "角色",
+			"showPosition": "显示我的角色",
+			"height": "身高",
+			"weight": "体重",
+			"bodyType": "体型",
+			"tags": "标签",
+			"aboutMe": "关于我",
+			"gender": "性别",
+			"pronouns": "代词",
+			"myTribes": "我的类型",
+			"showTribes": "显示我的类型",
+			"ethnicity": "族裔",
+			"relationshipStatus": "感情状态",
+			"lookingFor": "寻找",
+			"meetAt": "见面地点",
+			"acceptNsfwPics": "接受大尺度照片",
+			"tribesImInto": "我喜欢的类型",
+			"hivStatus": "HIV 状况",
+			"lastTested": "上次检测",
+			"sexualHealthPractices": "性健康习惯",
+			"vaccines": "疫苗接种"
+		},
+		"placeholders": {
+			"displayName": "所有人都会在 Grid 上看到这个…",
+			"aboutMe": "告诉大家你是谁、你在找什么（而不是你不找什么）",
+			"searchGenders": "搜索性别…",
+			"searchPronouns": "搜索代词…"
+		},
+		"age": {
+			"unit_one": "岁",
+			"unit_other": "岁",
+			"a11y": {
+				"value_one": "{{count}} 岁",
+				"value_other": "{{count}} 岁"
+			}
+		},
+		"notSet": "未填写",
+		"socialPlaceholder": "用户名",
+		"combo": {
+			"selected_one": "已选 {{count}}/{{max}}",
+			"selected_other": "已选 {{count}}/{{max}}",
+			"selectedAtMax_one": "已选 {{count}}/{{max}} · 移除一个才能再添加",
+			"selectedAtMax_other": "已选 {{count}}/{{max}} · 移除一个才能再添加",
+			"noMatches": "无结果",
+			"a11y": {
+				"remove": "移除 {{label}}",
+				"removed": "已移除 {{label}}",
+				"toggleList": "展开/收起列表"
+			}
+		},
+		"saved": "资料已更新",
+		"errors": {
+			"loadFailed": "无法加载你的资料。请重试。",
+			"saveFailed": "无法保存资料更改",
+			"bannedTerms": "无法保存——这些词不允许使用",
+			"bannedTermsField": "{{field}}：{{terms}}",
+			"bannedTermsEntries": "{{entries}}；{{entry}}"
+		}
+	}
+}

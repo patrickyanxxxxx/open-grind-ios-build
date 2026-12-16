@@ -1,0 +1,43 @@
+{
+	"tabs": {
+		"views": "访客",
+		"taps": "轻拍"
+	},
+	"taps": {
+		"empty": {
+			"title": "还没有轻拍",
+			"description": "去 <gridLink>Grid</gridLink> 找人，他们也许会轻拍回来。"
+		},
+		"errors": {
+			"refreshFailed": "刷新轻拍失败"
+		},
+		"notification": "轻拍了你"
+	},
+	"views": {
+		"empty": {
+			"title": "还没有访客",
+			"description": "有人看你的资料时，会显示在这里。"
+		},
+		"untracked": {
+			"title": "「谁看过我」已关闭",
+			"description": "Grindr 没有记录谁看过你的资料，因为 Grindr 设置里的「在“谁看过我”列表中显示我」已关闭。打开它也会改变官方 Grindr 应用里的设置，在那里别人能看到你看过他们的资料。Open Grind 只有在隐私设置里打开「显示我的浏览记录」时才会告诉别人。",
+			"enable": "打开"
+		},
+		"preview": {
+			"a11y": {
+				"secretAdmirer": "神秘仰慕者",
+				"hiddenViewer": "隐藏的访客"
+			},
+			"totalViews_one": "{{count}} 次浏览",
+			"totalViews_other": "{{count}} 次浏览",
+			"viewCount_one": "{{count}}<srOnly>次浏览</srOnly>",
+			"viewCount_other": "{{count}}<srOnly>次浏览</srOnly>",
+			"cappedViewCount_one": "{{count}}+<srOnly>次浏览</srOnly>",
+			"cappedViewCount_other": "{{count}}+<srOnly>次浏览</srOnly>"
+		},
+		"errors": {
+			"refreshFailed": "刷新访客失败",
+			"turnOnViewedMeFailed": "打开「谁看过我」失败"
+		}
+	}
+}

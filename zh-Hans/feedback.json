@@ -1,0 +1,176 @@
+{
+	"errorCopy": {
+		"copied": "已复制到剪贴板",
+		"errors": {
+			"copyFailed": "复制到剪贴板失败"
+		}
+	},
+	"copyErrorConfirm": {
+		"a11y": {
+			"preview": "错误详情"
+		},
+		"title": "复制错误详情？",
+		"warning": "在网上分享内容时请多加留意！",
+		"description": "错误详情可能包含你的个人数据。只有开发者要求时，才复制未经脱敏的内容。",
+		"redact": "脱敏个人数据（推荐）",
+		"copy": "复制"
+	},
+	"apiError": {
+		"connect": "无法连接 Grindr",
+		"http": "未收到 Grindr 的响应",
+		"requestBlocked": "Grindr 正在拦截你的请求",
+		"networkBlocked": "有东西在拦截你发往 Grindr 的请求",
+		"sessionStale": "会话刷新失败"
+	},
+	"apiErrorDisplay": {
+		"retryableFailure": "Grindr 出了点问题"
+	},
+	"appError": {
+		"connectionFailed": "无法连接 Grindr。请检查网络连接后重试。",
+		"rateLimited": "请求太频繁。请稍等片刻再重试。",
+		"notSignedIn": "你已退出登录",
+		"contentTooLarge": "超过上传上限",
+		"overLimit": "超过 {{limit}} 上限",
+		"unknown": "出了点问题",
+		"withCode": "错误 {{code}}：{{detail}}",
+		"webPage": "服务器返回了网页而非数据",
+		"titledWebPage": "服务器返回了网页：「{{title}}」"
+	},
+	"requestBlocked": {
+		"cloudflare": {
+			"title": "Grindr 正在拦截你的请求",
+			"description": "保护 Grindr API 的 Cloudflare 目前因可疑活动拦截了你的请求。",
+			"advice": "你也可以用下方按钮轮换设备参数。",
+			"knownIssue": "这是一个<knownIssueLink>已知问题</knownIssueLink>。"
+		},
+		"network": {
+			"title": "有东西在拦截你发往 Grindr 的请求",
+			"description": "VPN、DNS 过滤器、强制门户，或学校/工作网络可能在冒充 Grindr 应答，或者 Grindr API 前方的服务器拒绝了你的请求。",
+			"advice": "否则，请切换到其他网络，或用下方按钮轮换设备参数。"
+		},
+		"vpnHint": "如果你在使用 VPN，试着关掉它。",
+		"dontShowAgain": "本次会话不再显示",
+		"rotate": "轮换设备参数",
+		"rotated": "设备参数已轮换"
+	},
+	"sessionError": {
+		"rateLimited": {
+			"title": "请求太频繁",
+			"description": "Grindr 正在限制请求，会话未能刷新。请稍等片刻再重试。"
+		},
+		"refused": {
+			"title": "Grindr 拒绝了你的会话",
+			"description": "Grindr 不肯刷新你的会话。请重试；如果一直如此，请复制错误详情并报告。"
+		},
+		"unreachable": {
+			"title": "无法连接 Grindr",
+			"description": "Open Grind 无法连接 Grindr 来刷新会话。请检查网络连接后重试。如果一直如此，请复制错误详情并报告。"
+		},
+		"detailAfterAttempts_one": "{{detail}}（已尝试 {{count}} 次）",
+		"detailAfterAttempts_other": "{{detail}}（已尝试 {{count}} 次）",
+		"expired": "会话已过期。请重新登录。",
+		"dismiss": "关闭",
+		"errors": {
+			"tryAgainFailed": "仍无法刷新会话"
+		}
+	},
+	"sessionRecovery": {
+		"retrying": "会话刷新失败，正在重试…"
+	},
+	"accountStatus": {
+		"banned": {
+			"title": "账号已被封禁",
+			"description": "Grindr 已封禁此账号。",
+			"descriptionWithReason": "Grindr 已封禁此账号（{{reason}}）。"
+		},
+		"suspended": {
+			"title": "账号已被暂停",
+			"description": "Grindr 已暂停此账号。",
+			"descriptionWithReason": "Grindr 已暂停此账号（{{reason}}）。",
+			"descriptionUntil": "Grindr 已暂停此账号至 {{date}} {{time}}。",
+			"descriptionWithReasonUntil": "Grindr 已暂停此账号（{{reason}}）至 {{date}} {{time}}。"
+		},
+		"banReason": {
+			"underageAccess": "未成年访问",
+			"underageImpersonation": "冒充未成年",
+			"childEndangerment": "儿童保护与危害",
+			"unwantedMessaging": "反复或不受欢迎的消息",
+			"profileSpam": "个人资料垃圾信息与广告",
+			"phishingAndFraud": "网络钓鱼、诈骗与有害链接",
+			"botActivity": "自动化/机器人活动",
+			"drugSales": "毒品销售与分发",
+			"frequentDrugSolicitation": "频繁招揽毒品",
+			"occasionalDrugSolicitation": "偶尔招揽毒品",
+			"drugPromotion": "毒品宣传或美化毒品招揽",
+			"nonIllicitSubstances": "随意提及合法或非违禁物质与符号",
+			"paidSexualServices": "有偿性服务",
+			"mildSolicitation": "轻微招揽与随意邀约",
+			"saleOfSexualContent": "销售露骨性内容",
+			"mildInsults": "轻微辱骂与不尊重",
+			"bullying": "针对性欺凌与反复辱骂",
+			"hateSpeech": "仇恨言论与冒犯性内容",
+			"blackmailAndThreats": "敲诈勒索与直接威胁",
+			"privacyViolations": "侵犯隐私与人肉搜索",
+			"impersonation": "冒充与身份盗用",
+			"consentViolations": "违反同意原则",
+			"offlineIncidents": "严重的线下事件",
+			"generalAdvertising": "一般广告与招揽",
+			"businessSolicitation": "商业招揽",
+			"transactionalServices": "交易性服务",
+			"scamsAndPromotions": "诈骗与虚假促销",
+			"drugSeeking": "寻求毒品",
+			"drugFacilitation": "促成毒品交易",
+			"nonConsensualIntimateImagery": "未经同意的私密影像",
+			"sextortion": "性勒索"
+		},
+		"networkBlocked": {
+			"title": "网络已被拦截",
+			"description": "此网络已被 Grindr 拦截。请切换网络或关闭 VPN，然后重新登录。"
+		},
+		"securityCheck": {
+			"title": "安全检查未通过",
+			"description": "未能通过 Grindr 安全检查。请退出登录后重试。"
+		},
+		"ageRestricted": {
+			"title": "年龄受限",
+			"description": "Grindr 要求你的账号完成年龄验证。请在官方 App 中完成，然后重新登录。",
+			"verifyAge": "验证年龄"
+		},
+		"ageVerification": {
+			"title": "需要年龄验证",
+			"description": "Grindr 要求你先验证年龄才能继续。请在官方 Grindr App 中完成，然后重新登录。Open Grind 不会绕过年龄验证。"
+		},
+		"restricted": {
+			"title": "账号受限",
+			"description": "你的账号目前受限，无法使用。请查看官方 Grindr App 了解详情。"
+		},
+		"unsupportedVersion": {
+			"title": "更新 Open Grind",
+			"description": "Grindr 不再支持此版本的 Open Grind。",
+			"checkForUpdates": "检查更新"
+		},
+		"phoneVerification": {
+			"title": "需要电话验证",
+			"description": "请在官方 Grindr App 中验证你的电话号码，然后重新登录。"
+		},
+		"copyDetails": "复制详情",
+		"appeal": "申诉",
+		"ok": "确定"
+	},
+	"storageNotice": {
+		"unavailable": "此设备无法保持登录状态。关闭 App 后你将被退出登录。",
+		"keyringUnusable": "无法使用系统钥匙串。你的登录信息保存在一个只有你的系统用户账号能读取的明文文件中。"
+	},
+	"entitlementBypass": {
+		"title": "付费功能",
+		"explanation": "Open Grind 可以尝试通过暂时伪造你的地理位置到洪都拉斯来绕过此限制。<bypassGuideLink>了解更多</bypassGuideLink>。",
+		"bypass": "绕过",
+		"needsLocation": "使用此绕过方法前请先设置位置",
+		"errors": {
+			"bypassFailed": "无法绕过此付费功能"
+		}
+	},
+	"autoLocationToast": {
+		"message": "你的位置现在会通过 GPS 自动更新。在 {{menuIcon}} 菜单中可关闭此功能。"
+	}
+}

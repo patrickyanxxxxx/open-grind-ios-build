@@ -1,0 +1,360 @@
+{
+	"fields": {
+		"lastTested": "上次检测",
+		"imInto": "我喜欢",
+		"lookingFor": "想找",
+		"meetAt": "见面地点",
+		"acceptNsfwPics": "接受露骨照片？",
+		"hivStatus": "HIV 状态",
+		"vaccinatedFor": "已接种疫苗",
+		"pronouns": {
+			"errors": {
+				"loadFailed": "代词加载失败"
+			}
+		}
+	},
+	"sexualPosition": {
+		"top": "1（Top）",
+		"bottom": "0（Bottom）",
+		"versatile": "0.5（Vers）",
+		"versBottom": "偏0（Vers Bottom）",
+		"versTop": "偏1（Vers Top）",
+		"side": "Side（不做攻受）"
+	},
+	"lookingFor": {
+		"chat": "聊天",
+		"dates": "约会",
+		"friends": "交朋友",
+		"networking": "人脉",
+		"relationship": "恋爱关系",
+		"hookups": "约炮",
+		"afterLabel": {
+			"chat": "聊天",
+			"dates": "约会",
+			"friends": "交朋友",
+			"networking": "人脉",
+			"relationship": "恋爱关系",
+			"hookups": "约炮"
+		}
+	},
+	"acceptNsfwPics": {
+		"never": "从不",
+		"notAtFirst": "一开始不要",
+		"yesPlease": "欢迎发来"
+	},
+	"relationshipStatus": {
+		"single": "单身",
+		"dating": "约会中",
+		"exclusive": "专一交往中",
+		"committed": "已确定关系",
+		"partnered": "有伴侣",
+		"engaged": "已订婚",
+		"married": "已婚",
+		"openRelationship": "开放关系"
+	},
+	"bodyType": {
+		"toned": "紧致有型",
+		"average": "普通",
+		"large": "大码",
+		"muscular": "肌肉型",
+		"slim": "纤瘦",
+		"stocky": "壮实"
+	},
+	"tribe": {
+		"bear": "熊",
+		"cleanCut": "清爽",
+		"daddy": "爹系",
+		"discreet": "低调",
+		"geek": "宅系",
+		"jock": "体育生",
+		"leather": "皮革",
+		"otter": "水獭",
+		"poz": "HIV 阳性",
+		"rugged": "粗犷",
+		"trans": "跨性别",
+		"twink": "小鲜肉",
+		"sober": "清醒派",
+		"afterLabel": {
+			"bear": "熊",
+			"cleanCut": "清爽",
+			"daddy": "爹系",
+			"discreet": "低调",
+			"geek": "宅系",
+			"jock": "体育生",
+			"leather": "皮革",
+			"otter": "水獭",
+			"poz": "HIV 阳性",
+			"rugged": "粗犷",
+			"trans": "跨性别",
+			"twink": "小鲜肉",
+			"sober": "清醒派"
+		}
+	},
+	"meetAt": {
+		"myPlace": "我家",
+		"yourPlace": "你家",
+		"bar": "酒吧",
+		"coffeeShop": "咖啡馆",
+		"restaurant": "餐厅"
+	},
+	"ethnicity": {
+		"asian": "亚洲人",
+		"black": "黑人",
+		"latino": "拉丁裔",
+		"middleEastern": "中东人",
+		"mixed": "混血",
+		"nativeAmerican": "原住民",
+		"white": "白人",
+		"other": "其他",
+		"southAsian": "南亚人"
+	},
+	"hivStatus": {
+		"negative": "阴性",
+		"negativeOnPrep": "阴性，正在用 PrEP",
+		"positive": "阳性",
+		"positiveUndetectable": "阳性，病毒载量测不到",
+		"preferToDiscuss": "希望当面聊"
+	},
+	"healthPractice": {
+		"condoms": "用安全套",
+		"doxyPep": "我在用 doxyPEP",
+		"prep": "我在用 PrEP",
+		"hivUndetectable": "我 HIV 病毒载量测不到",
+		"preferToDiscuss": "希望当面聊",
+		"sober": "不喝酒不嗑药",
+		"drugFree": "不碰毒品"
+	},
+	"vaccine": {
+		"covid19": "COVID-19",
+		"monkeypox": "猴痘",
+		"meningitis": "脑膜炎"
+	},
+	"tap": {
+		"a11y": {
+			"icon": {
+				"friendly": "饼干拍一拍",
+				"hot": "火焰拍一拍",
+				"looking": "恶魔拍一拍"
+			},
+			"send": {
+				"friendly": "发送饼干拍一拍",
+				"hot": "发送火焰拍一拍",
+				"looking": "发送恶魔拍一拍"
+			},
+			"sent": {
+				"friendly": "饼干拍一拍已发送",
+				"hot": "火焰拍一拍已发送",
+				"looking": "恶魔拍一拍已发送"
+			},
+			"chooseTap": "选择拍一拍",
+			"otherTapsHint": "按 Shift+F10，或用下一个按钮查看其他拍一拍"
+		},
+		"errors": {
+			"sendFailed": "拍一拍发送失败"
+		}
+	},
+	"onlineStatus": {
+		"onlineNow": "在线",
+		"onlineNowVisiting": "在线 · 到访中",
+		"visiting": "到访中",
+		"lastOnline": "{{ago}}在线",
+		"offline": "离线"
+	},
+	"newBadge": {
+		"label": "新",
+		"title": "最近加入"
+	},
+	"favoriteStar": {
+		"a11y": {
+			"label": "收藏"
+		}
+	},
+	"miniCard": {
+		"a11y": {
+			"chattedRecently": "最近聊过",
+			"anonymous": "个人资料"
+		},
+		"unreadCount_one": "{{count}} <srOnly>条未读消息</srOnly>",
+		"unreadCount_other": "{{count}} <srOnly>条未读消息</srOnly>",
+		"cappedUnreadCount_one": "<cappedCount>{{count}}+</cappedCount> <srOnly>条未读消息</srOnly>",
+		"cappedUnreadCount_other": "<cappedCount>{{count}}+</cappedCount> <srOnly>条未读消息</srOnly>"
+	},
+	"item": {
+		"a11y": {
+			"profileLink": "{{name}} 的个人资料"
+		}
+	},
+	"imageCarousel": {
+		"a11y": {
+			"photo": "个人资料照片 {{position}}/{{total}}"
+		},
+		"reply": {
+			"sent": "消息已发送"
+		}
+	},
+	"backButton": {
+		"a11y": {
+			"navigation": "返回"
+		}
+	},
+	"bottomNav": {
+		"a11y": {
+			"navigation": "聊天和拍一拍"
+		}
+	},
+	"topNav": {
+		"a11y": {
+			"navigation": "个人资料操作"
+		},
+		"editProfile": "编辑个人资料",
+		"favorite": {
+			"a11y": {
+				"add": "加入收藏",
+				"remove": "取消收藏"
+			},
+			"errors": {
+				"addFailed": "加入收藏失败",
+				"removeFailed": "取消收藏失败"
+			}
+		},
+		"actionsMenu": {
+			"a11y": {
+				"trigger": "个人资料菜单"
+			},
+			"copyId": "复制个人资料 ID",
+			"idCopied": "个人资料 ID {{id}} 已复制到剪贴板",
+			"report": "举报用户",
+			"hide": "隐藏用户",
+			"block": "拉黑用户",
+			"errors": {
+				"copyIdFailed": "个人资料 ID 复制失败"
+			}
+		}
+	},
+	"page": {
+		"title": "个人资料",
+		"errors": {
+			"refreshFailed": "个人资料刷新失败"
+		}
+	},
+	"creationEstimate": "个人资料大约创建于 {{date}}",
+	"visit": {
+		"errors": {
+			"recordFailed": "无法记录你查看此个人资料"
+		}
+	},
+	"viewability": {
+		"errors": {
+			"blockIgnored": "不能拉黑此用户，试试隐藏吧。"
+		}
+	},
+	"blocked": {
+		"byUs": "你已拉黑此用户",
+		"byThem": "此用户已拉黑你",
+		"unblock": "取消拉黑",
+		"bugHint": "如果你确定这是 App 的 bug，请<reportIssueLink>报告问题</reportIssueLink>。"
+	},
+	"hidden": {
+		"title": "你已隐藏此用户",
+		"unhide": "取消隐藏"
+	},
+	"favoriteNote": {
+		"add": "添加备注",
+		"title": "备注",
+		"a11y": {
+			"description": "关于此个人资料的私人备注，只有你能看到。"
+		},
+		"placeholder": "给此个人资料写备注…",
+		"phoneNumber": {
+			"label": "电话号码",
+			"placeholder": "可选"
+		},
+		"saved": "备注已保存",
+		"deleted": "备注已删除",
+		"errors": {
+			"saveFailed": "备注保存失败"
+		}
+	},
+	"report": {
+		"reason": {
+			"spam": "垃圾信息",
+			"harassmentBullying": "骚扰或欺凌",
+			"hateDiscrimination": "仇恨言论/歧视",
+			"nudityPornography": "裸露或色情",
+			"underage": "未成年",
+			"impersonation": "冒充他人",
+			"illegalActivity": "非法活动",
+			"sexualSolicitation": "性招揽",
+			"seriousInPersonIncident": "严重的线下事件"
+		},
+		"location": {
+			"profilePhoto": "个人资料照片",
+			"profileInformation": "个人资料信息",
+			"chatMessage": "聊天消息",
+			"album": "相册",
+			"rightNowPhoto": "Right Now 照片",
+			"rightNowText": "Right Now 文字"
+		},
+		"profile": {
+			"title": "举报用户",
+			"a11y": {
+				"description": "向 Grindr 发送关于此用户的举报。"
+			}
+		},
+		"message": {
+			"title": "举报消息",
+			"a11y": {
+				"description": "向 Grindr 发送关于此用户消息的举报。"
+			}
+		},
+		"submitted": "举报已提交",
+		"reviewed": "Grindr 会审核你的举报。",
+		"blockHint": "你可以拉黑此用户，这样你们就不会再看到彼此。",
+		"done": "完成",
+		"a11y": {
+			"reason": "原因"
+		},
+		"whereItHappened": "发生位置",
+		"details": "详情（可选）",
+		"inPersonIncident": {
+			"note": "Grindr 的信任与安全团队通过其帮助中心处理严重的线下事件。表单将在浏览器中打开。",
+			"openHelpForm": "打开帮助表单"
+		},
+		"submit": "提交举报",
+		"errors": {
+			"sendFailed": "举报发送失败"
+		},
+		"rightNowPost": {
+			"title": "举报帖子",
+			"a11y": {
+				"description": "向 Grindr 发送关于此 Right Now 帖子的举报。"
+			},
+			"reviewed": "Grindr 会审核此帖子。",
+			"alreadyReported": "已举报",
+			"awaitingModeration": "等待审核",
+			"awaitingModerationSince": "{{time}} · 等待审核",
+			"errors": {
+				"checkFailed": "无法检查是否已举报过"
+			}
+		}
+	},
+	"rightNow": {
+		"badge": {
+			"hosting": "可接待",
+			"rightNow": "Right Now"
+		},
+		"indicator": {
+			"hosting": "Right Now · 可接待",
+			"active": "Right Now"
+		},
+		"post": {
+			"open": "Right Now",
+			"errors": {
+				"openFailed": "Right Now 帖子打开失败"
+			}
+		},
+		"viewer": {
+			"edit": "编辑帖子"
+		}
+	}
+}

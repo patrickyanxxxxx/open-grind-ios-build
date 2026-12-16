@@ -1,0 +1,246 @@
+{
+	"addons": {
+		"googleOauth": {
+			"name": "Open Grind Google OAuth 应用",
+			"stage": {
+				"install": {
+					"available": "Open Grind Google OAuth 应用 已可用",
+					"downloading": "正在下载 Open Grind Google OAuth 应用…",
+					"verifying": "正在验证 Open Grind Google OAuth 应用…",
+					"paused": "Open Grind Google OAuth 应用 可供下载",
+					"ready": "Open Grind Google OAuth 应用 已下载",
+					"installing": "正在安装 Open Grind Google OAuth 应用…"
+				},
+				"update": {
+					"available": "Open Grind Google OAuth 应用 有更新可用",
+					"downloading": "正在下载 Open Grind Google OAuth 应用 的更新…",
+					"verifying": "正在验证 Open Grind Google OAuth 应用 的更新…",
+					"paused": "Open Grind Google OAuth 应用 有更新可用",
+					"ready": "Open Grind Google OAuth 应用 的更新已下载",
+					"installing": "正在更新 Open Grind Google OAuth 应用…"
+				}
+			},
+			"installed": "Open Grind Google OAuth 应用 已安装",
+			"installedVersion": "Open Grind Google OAuth 应用 已安装：{{tag}}",
+			"updated": "Open Grind Google OAuth 应用 已更新",
+			"updatedVersion": "Open Grind Google OAuth 应用 已更新：{{tag}}",
+			"upToDate": "Open Grind Google OAuth 应用 已是最新版本",
+			"errors": {
+				"externallyManaged": "安装 Open Grind Google OAuth 应用 的商店负责管理其更新",
+				"foreignSigner": "此版本并非由 Open Grind 签名，因此无法安装 Open Grind Google OAuth 应用",
+				"foreignTarget": "已安装的 Open Grind Google OAuth 应用 并非由 Open Grind 签名。卸载它以安装官方版。",
+				"noReleaseArtifacts": "尚未为此设备发布 Open Grind Google OAuth 应用",
+				"undetermined": "Open Grind 无法确定自己是否可以安装 Open Grind Google OAuth 应用",
+				"downloadFailed": "无法下载 Open Grind Google OAuth 应用",
+				"verifyFailed": "无法验证 Open Grind Google OAuth 应用",
+				"saveDownloadFailed": "无法保存 Open Grind Google OAuth 应用 的下载",
+				"installFailed": "无法安装 Open Grind Google OAuth 应用",
+				"updateFailed": "无法更新 Open Grind Google OAuth 应用",
+				"noStorageToInstall": "存储空间不足，无法安装 Open Grind Google OAuth 应用",
+				"noStorageToUpdate": "存储空间不足，无法更新 Open Grind Google OAuth 应用",
+				"busy": "请等待 Open Grind Google OAuth 应用 下载完成",
+				"noRelease": "尚未发布 Open Grind Google OAuth 应用 的版本"
+			}
+		},
+		"recaptcha": {
+			"name": "Open Grind reCAPTCHA 助手",
+			"stage": {
+				"install": {
+					"available": "Open Grind reCAPTCHA 助手 已可用",
+					"downloading": "正在下载 Open Grind reCAPTCHA 助手…",
+					"verifying": "正在验证 Open Grind reCAPTCHA 助手…",
+					"paused": "Open Grind reCAPTCHA 助手 可供下载",
+					"ready": "Open Grind reCAPTCHA 助手 已下载",
+					"installing": "正在安装 Open Grind reCAPTCHA 助手…"
+				},
+				"update": {
+					"available": "Open Grind reCAPTCHA 助手 有更新可用",
+					"downloading": "正在下载 Open Grind reCAPTCHA 助手 的更新…",
+					"verifying": "正在验证 Open Grind reCAPTCHA 助手 的更新…",
+					"paused": "Open Grind reCAPTCHA 助手 有更新可用",
+					"ready": "Open Grind reCAPTCHA 助手 的更新已下载",
+					"installing": "正在更新 Open Grind reCAPTCHA 助手…"
+				}
+			},
+			"installed": "Open Grind reCAPTCHA 助手 已安装",
+			"installedVersion": "Open Grind reCAPTCHA 助手 已安装：{{tag}}",
+			"updated": "Open Grind reCAPTCHA 助手 已更新",
+			"updatedVersion": "Open Grind reCAPTCHA 助手 已更新：{{tag}}",
+			"upToDate": "Open Grind reCAPTCHA 助手 已是最新版本",
+			"errors": {
+				"externallyManaged": "安装 Open Grind reCAPTCHA 助手 的商店负责管理其更新",
+				"foreignSigner": "此版本并非由 Open Grind 签名，因此无法安装 Open Grind reCAPTCHA 助手",
+				"foreignTarget": "已安装的 Open Grind reCAPTCHA 助手 并非由 Open Grind 签名。卸载它以安装官方版。",
+				"noReleaseArtifacts": "尚未为此设备发布 Open Grind reCAPTCHA 助手",
+				"undetermined": "Open Grind 无法确定自己是否可以安装 Open Grind reCAPTCHA 助手",
+				"downloadFailed": "无法下载 Open Grind reCAPTCHA 助手",
+				"verifyFailed": "无法验证 Open Grind reCAPTCHA 助手",
+				"saveDownloadFailed": "无法保存 Open Grind reCAPTCHA 助手 的下载",
+				"installFailed": "无法安装 Open Grind reCAPTCHA 助手",
+				"updateFailed": "无法更新 Open Grind reCAPTCHA 助手",
+				"noStorageToInstall": "存储空间不足，无法安装 Open Grind reCAPTCHA 助手",
+				"noStorageToUpdate": "存储空间不足，无法更新 Open Grind reCAPTCHA 助手",
+				"busy": "请等待 Open Grind reCAPTCHA 助手 下载完成",
+				"noRelease": "尚未发布 Open Grind reCAPTCHA 助手 的版本"
+			}
+		},
+		"fcm": {
+			"name": "Open Grind FCM 服务",
+			"stage": {
+				"install": {
+					"available": "Open Grind FCM 服务 已可用",
+					"downloading": "正在下载 Open Grind FCM 服务…",
+					"verifying": "正在验证 Open Grind FCM 服务…",
+					"paused": "Open Grind FCM 服务 可供下载",
+					"ready": "Open Grind FCM 服务 已下载",
+					"installing": "正在安装 Open Grind FCM 服务…"
+				},
+				"update": {
+					"available": "Open Grind FCM 服务 有更新可用",
+					"downloading": "正在下载 Open Grind FCM 服务 的更新…",
+					"verifying": "正在验证 Open Grind FCM 服务 的更新…",
+					"paused": "Open Grind FCM 服务 有更新可用",
+					"ready": "Open Grind FCM 服务 的更新已下载",
+					"installing": "正在更新 Open Grind FCM 服务…"
+				}
+			},
+			"installed": "Open Grind FCM 服务 已安装",
+			"installedVersion": "Open Grind FCM 服务 已安装：{{tag}}",
+			"updated": "Open Grind FCM 服务 已更新",
+			"updatedVersion": "Open Grind FCM 服务 已更新：{{tag}}",
+			"upToDate": "Open Grind FCM 服务 已是最新版本",
+			"errors": {
+				"externallyManaged": "安装 Open Grind FCM 服务 的商店负责管理其更新",
+				"foreignSigner": "此版本并非由 Open Grind 签名，因此无法安装 Open Grind FCM 服务",
+				"foreignTarget": "已安装的 Open Grind FCM 服务 并非由 Open Grind 签名。卸载它以安装官方版。",
+				"noReleaseArtifacts": "尚未为此设备发布 Open Grind FCM 服务",
+				"undetermined": "Open Grind 无法确定自己是否可以安装 Open Grind FCM 服务",
+				"downloadFailed": "无法下载 Open Grind FCM 服务",
+				"verifyFailed": "无法验证 Open Grind FCM 服务",
+				"saveDownloadFailed": "无法保存 Open Grind FCM 服务 的下载",
+				"installFailed": "无法安装 Open Grind FCM 服务",
+				"updateFailed": "无法更新 Open Grind FCM 服务",
+				"noStorageToInstall": "存储空间不足，无法安装 Open Grind FCM 服务",
+				"noStorageToUpdate": "存储空间不足，无法更新 Open Grind FCM 服务",
+				"busy": "请等待 Open Grind FCM 服务 下载完成",
+				"noRelease": "尚未发布 Open Grind FCM 服务 的版本"
+			}
+		}
+	},
+	"stage": {
+		"available": "有新更新",
+		"downloading": "正在下载更新…",
+		"verifying": "正在验证更新…",
+		"paused": "有可用更新",
+		"ready": "更新已下载",
+		"installing": "正在安装…",
+		"hints": {
+			"installOrDismiss": "点按安装，滑动关闭",
+			"download": "点按下载",
+			"install": "点按安装",
+			"updateOrDismiss": "点按更新，滑动关闭",
+			"update": "点按更新"
+		}
+	},
+	"toasts": {
+		"a11y": {
+			"stopDownload": "停止下载"
+		},
+		"manualInstall": "更新已在 Finder 中准备好",
+		"updatedTo": "已更新到 {{tag}}",
+		"changelog": "点按查看更新日志",
+		"upToDate": "Open Grind 已是最新版本"
+	},
+	"errors": {
+		"network": "无法连接发布服务器",
+		"serverRefused": "发布服务器拒绝了请求",
+		"malformedIndex": "发布服务器发送了无法读取的内容",
+		"noArtifact": "此版本没有适用于此平台的下载",
+		"verifyFailed": "无法验证更新",
+		"foreignUrl": "此版本指向发布服务器之外的位置",
+		"writeFailed": "无法将更新写入存储空间",
+		"oversize": "下载内容比发布说明的更大",
+		"assetReplaced": "下载期间版本发生了变化。请重试。",
+		"canceled": "更新已取消",
+		"nothingStaged": "没有可安装的更新",
+		"needsUnknownSources": "Open Grind 需要安装更新的权限",
+		"needsManualInstall": "退出 Open Grind，然后将它拖到“应用程序”上",
+		"installFailed": "无法安装更新",
+		"checkTooSoon": "最近已经检查过更新",
+		"autoChecksDisabled": "自动检查更新已禁用",
+		"unknownComponent": "Open Grind 不认识该组件",
+		"busy": "已有另一个下载正在进行",
+		"busyApp": "请等待 Open Grind 更新下载完成",
+		"noStorage": "存储空间不足，无法安装更新",
+		"noRelease": "尚未发布 Open Grind 版本",
+		"checkFailed": "无法检查更新",
+		"unsupported": {
+			"externallyManaged": "更新由安装此应用的商店管理",
+			"foreignSigner": "此版本并非由 Open Grind 签名",
+			"foreignTarget": "已安装的应用并非由 Open Grind 签名",
+			"undetermined": "Open Grind 无法确定自己是否可以更新",
+			"noReleaseArtifacts": "尚未发布适用于此平台的版本",
+			"sandboxed": "此应用所在的沙盒会管理自己的更新",
+			"locationNotWritable": "Open Grind 无法在其目录中安装更新"
+		}
+	},
+	"flow": {
+		"finishOtherInstall": "先完成另一个安装",
+		"errors": {
+			"startDownloadFailed": "无法开始下载",
+			"openPermissionScreenFailed": "无法打开安装权限页面",
+			"stopDownloadFailed": "无法停止下载",
+			"downloadFailed": "无法下载更新"
+		}
+	},
+	"checks": {
+		"noUpdates": "没有可用更新",
+		"noAddons": "未安装插件"
+	},
+	"settings": {
+		"checkNow": "检查更新",
+		"automaticChecks": {
+			"addonsTitle": "自动检查插件更新",
+			"description": {
+				"app": "定期向 git.opengrind.org 请求 Open Grind 的更新。不会发送任何可识别个人身份的信息，也不会存储或分析任何请求。",
+				"appAndAddons": "定期向 git.opengrind.org 请求 Open Grind 及其插件的更新。不会发送任何可识别个人身份的信息，也不会存储或分析任何请求。",
+				"addonsOnly": "定期询问 git.opengrind.org 你已安装的插件是否有新版本发布。Open Grind 本身不会从这里更新。不会发送任何可识别个人身份的信息，也不会存储或分析任何请求。"
+			}
+		},
+		"errors": {
+			"loadFailed": "无法加载更新设置",
+			"saveFailed": "无法保存更新设置"
+		}
+	},
+	"push": {
+		"errors": {
+			"enableFailed": "无法启用通知",
+			"disableFailed": "无法禁用通知",
+			"enableFastModeFailed": "无法为推送通知启用快速模式",
+			"switchToSlowModeFailed": "无法将推送通知切换到慢速模式",
+			"relayNoDistributor": "请安装 UnifiedPush 分发应用（例如 ntfy），然后重试。",
+			"relayActionRequired": "请完成 UnifiedPush 分发应用的设置，然后重试。",
+			"relayServerUnavailable": "Open Grind 的服务器没有响应。请稍后重试。",
+			"relayServerUnverified": "Open Grind 的服务器未通过安全检查，因此 Open Grind 没有向它发送任何内容。",
+			"relayDestinationRejected": "Open Grind 的服务器无法投递到你的 UnifiedPush 应用。请换一个 UnifiedPush 应用试试。",
+			"relayDestinationFull": "已有太多设置在使用这个 UnifiedPush 地址。请换一个 UnifiedPush 应用试试。",
+			"relayEnrollmentExists": "Open Grind 的服务器已有此设置。请重试。",
+			"relayStopped": "快速模式已停止工作。请重新设置。",
+			"relayStoppedUnverified": "快速模式已停止，因为 Open Grind 的服务器未通过安全检查。",
+			"relayStoppedOutdated": "更新 Open Grind 以继续使用快速模式通知。",
+			"relayStoppedServerChanged": "快速模式已关闭，因为此版本使用不同的推送服务器。",
+			"relayStoppedAction": "设置",
+			"relayUpdateAction": "更新",
+			"apnsRegistrationFailed": "无法注册通知。请重试。"
+		},
+		"paused": "通知已暂停，直到你打开 Open Grind。"
+	},
+	"transfers": {
+		"channel": "传输"
+	},
+	"location": {
+		"title": "将 Open Grind 移到“应用程序”",
+		"description": "Open Grind 会原地更新自己，因此必须从 {{folder}} 运行。",
+		"quit": "退出"
+	}
+}

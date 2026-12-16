@@ -1,0 +1,136 @@
+{
+	"documentTitle": "{{page}} — Open Grind",
+	"error": {
+		"pageNotFound": "页面不存在",
+		"title": "出现意外错误",
+		"description": "加载此页面时出了点问题。",
+		"goHome": "去浏览",
+		"reportIssue": "报告问题"
+	},
+	"subpageScreen": {
+		"a11y": {
+			"navigation": "页面"
+		}
+	},
+	"backLink": {
+		"a11y": {
+			"label": "返回"
+		}
+	},
+	"saveChangesBar": {
+		"save": "保存更改"
+	},
+	"discardChangesDialog": {
+		"title": "放弃更改？",
+		"description": "你有未保存的更改。",
+		"keepEditing": "继续编辑",
+		"discard": "放弃"
+	},
+	"dataRefreshControl": {
+		"pullHint": "下拉刷新",
+		"releaseHint": "松开刷新",
+		"refreshButton": "刷新",
+		"a11y": {
+			"refreshing": "刷新中",
+			"refreshed": "已刷新"
+		}
+	},
+	"scrollToTopButton": {
+		"a11y": {
+			"label": "回到顶部",
+			"labelWithText": "{{text}}，回到顶部"
+		}
+	},
+	"toaster": {
+		"a11y": {
+			"region": "通知",
+			"close": "关闭通知"
+		}
+	},
+	"navBar": {
+		"a11y": {
+			"navigation": "主导航",
+			"me": "我",
+			"sections": "板块",
+			"newTaps": "新的轻拍",
+			"unreadMessages": "未读消息"
+		},
+		"tabs": {
+			"browse": "浏览",
+			"rightNow": "立即约",
+			"inbox": "收件箱"
+		}
+	},
+	"notFound": {
+		"description": "你要找的页面不存在。",
+		"clippy": {
+			"lost": "看起来你有点迷路了。",
+			"offer": "需要帮忙吗？",
+			"promise": "放心，Clippy 绝不会",
+			"never": {
+				"sellData": "出卖你的信息",
+				"ageVerification": "加入 AI 年龄验证",
+				"exploitation": "剥削陷入困境的酷儿"
+			},
+			"a11y": {
+				"image": "Clippy"
+			}
+		}
+	},
+	"onboarding": {
+		"title": "欢迎",
+		"tagline": "非官方 Grindr 客户端",
+		"description": "跨平台、免费、自由开源、无广告、无追踪、注重隐私、由社区驱动",
+		"addToAppsMenu": "把 Open Grind 添加到应用菜单",
+		"start": "开始使用",
+		"errors": {
+			"finishSetupFailed": "无法完成设置"
+		}
+	},
+	"webViewWarning": {
+		"title": "Android WebView 可能太旧",
+		"description": "在旧版 Android System WebView 上，Open Grind 可能无法正确显示。此版本需要 WebView {{minimumVersion}} 或更高版本。",
+		"detected": "检测到的提供方：{{provider}}（{{version}}）",
+		"unknownProvider": "未知提供方",
+		"unknownVersion": "未知版本",
+		"update": "更新 WebView",
+		"continue": "仍要继续",
+		"desktop": {
+			"title": "WebView 可能太旧",
+			"webView2": {
+				"description": "Open Grind 需要 Microsoft Edge WebView2 {{minimumVersion}} 或更高版本才能正确显示（当前为 {{version}}）。",
+				"update": "更新 WebView2 运行时，然后重启应用。"
+			},
+			"webKitGtk": {
+				"description": "Open Grind 需要 WebKitGTK {{minimumVersion}} 或更高版本才能正确显示（当前为 {{version}}）。",
+				"update": "更新 webkit2gtk / 你的发行版，然后重启应用。"
+			}
+		}
+	},
+	"predecessor": {
+		"title": "请先退出旧版 Open Grind",
+		"description": "旧版 Open Grind 仍在运行。请退出它，然后重新打开 Open Grind。",
+		"quit": "退出"
+	},
+	"menuBar": {
+		"about": "关于 Open Grind",
+		"services": "服务",
+		"hide": "隐藏 Open Grind",
+		"hideOthers": "隐藏其他",
+		"quit": "退出 Open Grind",
+		"file": "文件",
+		"closeWindow": "关闭窗口",
+		"edit": "编辑",
+		"undo": "撤销",
+		"redo": "重做",
+		"cut": "剪切",
+		"copy": "复制",
+		"paste": "粘贴",
+		"selectAll": "全选",
+		"view": "显示",
+		"window": "窗口",
+		"minimize": "最小化",
+		"zoom": "缩放",
+		"help": "帮助"
+	}
+}
