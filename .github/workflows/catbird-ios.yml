@@ -19,33 +19,43 @@ jobs:
           repository: joshlacal/Catbird
           path: Catbird
           persist-credentials: false
-      - name: Detect latest Xcode
-        id: xcode
+      - name: Checkout Petrel
+        uses: actions/checkout@v4
+        with:
+          repository: joshlacal/Petrel
+          ref: ed090a160b1bb3e0f897dfcc541d9f8c261c428d
+          path: Petrel
+          persist-credentials: false
+      - name: Checkout PetrelCatbird
+        uses: actions/checkout@v4
+        with:
+          repository: joshlacal/PetrelCatbird
+          ref: f3bf6202c4b1fa480ff1b88902a10574e88aa4b2
+          path: PetrelCatbird
+          persist-credentials: false
+      - name: Checkout CatbirdMLSCore
+        uses: actions/checkout@v4
+        with:
+          repository: joshlacal/CatbirdMLSCore
+          ref: b965b1fb582540e574344e4017371fee7418c978
+          path: CatbirdMLSCore
+          persist-credentials: false
+      - name: Select latest Xcode
         run: |
           ls /Applications | grep -i xcode || true
           LATEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
           sudo xcode-select -s "$LATEST/Contents/Developer"
-          VER=$(xcodebuild -version | head -1)
-          BUILD=$(xcodebuild -version | tail -1 | sed 's/Build version //')
-          echo "developer_dir=$LATEST/Contents/Developer" >> "$GITHUB_OUTPUT"
-          echo "version=$VER" >> "$GITHUB_OUTPUT"
-          echo "build=$BUILD" >> "$GITHUB_OUTPUT"
-      - name: Setup Xcode workspace
-        uses: ./Catbird/.github/actions/setup-xcode-workspace
-        with:
-          dependency_mode: sibling
-          working_directory: Catbird
-          reports_dir: ${{ github.workspace }}/validation
-          platform: ios-device
-          configuration: release
-          developer_dir: ${{ steps.xcode.outputs.developer_dir }}
-          xcode_version: ${{ steps.xcode.outputs.version }}
-          xcode_build: ${{ steps.xcode.outputs.build }}
+          xcodebuild -version
+          xcrun metal --version || echo "metal not installed"
+      - name: Ensure MetalToolchain
+        continue-on-error: true
+        run: |
+          if xcrun metal --version >/dev/null 2>&1; then echo ok; else xcodebuild -downloadComponent MetalToolchain || echo fail; fi
       - name: Archive unsigned
         working-directory: Catbird
         run: |
           set -o pipefail
-          xcodebuild archive -project Catbird.xcodeproj -scheme Catbird -configuration Release -destination 'generic/platform=iOS' -xcconfig ReleaseDeadStrip.xcconfig -archivePath "$RUNNER_TEMP/Catbird.xcarchive" -derivedDataPath "$RUNNER_TEMP/DerivedData" -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" -disableAutomaticPackageResolution -skipPackageUpdates -jobs 3 CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" ENABLE_CODE_COVERAGE=NO 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+          xcodebuild archive -project Catbird.xcodeproj -scheme Catbird -configuration Release -destination 'generic/platform=iOS' -xcconfig ReleaseDeadStrip.xcconfig -archivePath "$RUNNER_TEMP/Catbird.xcarchive" -derivedDataPath "$RUNNER_TEMP/DerivedData" -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" -skipMacroValidation -jobs 3 CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" ENABLE_CODE_COVERAGE=NO 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
       - name: Upload build log
         if: always()
         uses: actions/upload-artifact@v4
