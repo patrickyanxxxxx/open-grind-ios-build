@@ -1,0 +1,72 @@
+name: Build Catbird iOS IPA
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/catbird-ios.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 180
+    env:
+      CATBIRD_MLS_LOCAL_INTEGRATION: "1"
+    steps:
+      - name: Checkout Catbird
+        uses: actions/checkout@v4
+        with:
+          repository: joshlacal/Catbird
+          path: Catbird
+          persist-credentials: false
+      - name: Detect latest Xcode
+        id: xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          LATEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
+          sudo xcode-select -s "$LATEST/Contents/Developer"
+          VER=$(xcodebuild -version | head -1)
+          BUILD=$(xcodebuild -version | tail -1 | sed 's/Build version //')
+          echo "developer_dir=$LATEST/Contents/Developer" >> "$GITHUB_OUTPUT"
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          echo "build=$BUILD" >> "$GITHUB_OUTPUT"
+      - name: Setup Xcode workspace
+        uses: ./Catbird/.github/actions/setup-xcode-workspace
+        with:
+          dependency_mode: sibling
+          working_directory: Catbird
+          reports_dir: ${{ github.workspace }}/validation
+          platform: ios-device
+          configuration: release
+          developer_dir: ${{ steps.xcode.outputs.developer_dir }}
+          xcode_version: ${{ steps.xcode.outputs.version }}
+          xcode_build: ${{ steps.xcode.outputs.build }}
+      - name: Archive unsigned
+        working-directory: Catbird
+        run: |
+          set -o pipefail
+          xcodebuild archive -project Catbird.xcodeproj -scheme Catbird -configuration Release -destination 'generic/platform=iOS' -xcconfig ReleaseDeadStrip.xcconfig -archivePath "$RUNNER_TEMP/Catbird.xcarchive" -derivedDataPath "$RUNNER_TEMP/DerivedData" -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" -disableAutomaticPackageResolution -skipPackageUpdates -jobs 3 CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" ENABLE_CODE_COVERAGE=NO 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catbird-build-log
+          path: build.log
+          if-no-files-found: ignore
+      - name: Package IPA
+        run: |
+          APP=$(ls -d "$RUNNER_TEMP/Catbird.xcarchive/Products/Applications/"*.app | head -1)
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry catbird.ipa Payload
+          ls -lh catbird.ipa
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: catbird-ios-ipa
+          path: catbird.ipa
+      - name: Publish release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "catbird-ipa-${{ github.run_number }}" catbird.ipa --repo "${{ github.repository }}" --title "Catbird iOS IPA build ${{ github.run_number }}" --notes "Unsigned Catbird Release build, re-sign before install."
